@@ -1,0 +1,102 @@
+/* Trilha 2: Balé e dança. Ordem de estudo cronológica.
+   Mesma estrutura das artes visuais; as "obras" aqui são coreografias, e a leitura guiada
+   treina reconhecer passos, escola e época pela estética. */
+window.MOD_BD = [
+{id:"bd00", n:0, titulo:"Como ler uma dança", periodo:"Antes de começar", eras:[], medalha:"Olhar de plateia",
+ resumo:"O módulo de primeiros passos da trilha de dança. O vocabulário que vai aparecer em todos os módulos e um jeito de assistir a uma coreografia prestando atenção no que importa.",
+ aulas:["Posições dos pés e dos braços","O vocabulário francês do balé: plié, tendu, jeté, arabesque, attitude, pirouette","A aula de balé: barra, centro, adágio e allegro","Como é um balé de repertório: atos, corpo de baile, solistas","O grand pas de deux: entrada, adágio, variações e coda","Assistir de verdade: música, espaço, figurino, cenário e luz"],
+ destaques:["Uma aula completa, da barra ao centro","Grand pas de deux de Dom Quixote","Variação de Kitri","Dança dos pequenos cisnes, O Lago dos Cisnes","Entrada das Sombras, La Bayadère"],
+ glossario:["en dehors","plié","arabesque","attitude","pas de deux","corpo de baile"],
+ leitura:"Descrever uma coreografia em quatro passos: quem dança, que passos aparecem, como usam o espaço e como conversam com a música."},
+
+{id:"bd01", n:1, titulo:"Raízes da dança", periodo:"Pré-história à Antiguidade, e tradições vivas", eras:["e1"], medalha:"Medalha do Ritual",
+ resumo:"Antes do palco, a dança era rito, festa e oração. Danças pintadas em cavernas e túmulos, o coro do teatro grego, a pantomima romana e as danças clássicas da Índia e do Japão, que existem até hoje.",
+ aulas:["Dança e rito nas primeiras sociedades","Egito e Mesopotâmia: dança nos templos e nas festas","Grécia: o coro, Dioniso e o teatro","Roma: pantomima e espetáculo","Índia: o Natya Shastra e as danças clássicas","Japão: Noh e Kabuki"],
+ destaques:["Dançarinas nas pinturas do túmulo de Nebamun","O coro da tragédia grega","Natya Shastra","Shiva Nataraja, o senhor da dança","Bharatanatyam","Kathak","Teatro Noh","Kabuki"],
+ glossario:["rito","coro","pantomima","Natya Shastra","mudra","Noh"],
+ leitura:"Reconhecer gestos que contam uma história, como os mudras indianos, e comparar com a pantomima do balé."},
+
+{id:"bd02", n:2, titulo:"Danças medievais e de corte do Renascimento", periodo:"c. 1100 a 1600", eras:["e2","e3"], medalha:"Medalha da Pavana",
+ resumo:"Das danças de roda medievais às cortes italianas, onde surgem os primeiros mestres de dança e os primeiros manuais. A moda passa para a França, onde o Ballet Comique de la Reine, de 1581, é considerado o primeiro balé.",
+ aulas:["Idade Média: carola, estampie e a dança macabra","Os mestres de dança italianos","Danças de salão da época: basse danse, pavana e galharda","Festas, intermezzi e o balletto","Catarina de Médici leva a dança para a França","O Ballet Comique de la Reine (1581)","A Orchésographie de Arbeau e as masques inglesas"],
+ destaques:["De arte saltandi, Domenico da Piacenza","Tratado de Guglielmo Ebreo","Ballet Comique de la Reine (1581)","Orchésographie, Thoinot Arbeau (1589)","Pavana","Galharda","Masques de Ben Jonson e Inigo Jones"],
+ glossario:["carola","basse danse","pavana","galharda","balletto","intermezzo","masque"],
+ leitura:"Diferenciar uma dança de corte (lenta, em grupo, para ser vista de cima) de uma dança de palco."},
+
+{id:"bd03", n:3, titulo:"Luís XIV e o nascimento do balé", periodo:"1650 a 1720", eras:["e4","e5"], medalha:"Medalha do Rei Sol",
+ resumo:"O rei que dançava como o Sol cria a Academia Real de Dança. Beauchamp fixa as cinco posições, Lully compõe, Molière escreve, e nasce a Ópera de Paris, a primeira companhia profissional.",
+ aulas:["O Ballet Royal de la Nuit e o Rei Sol","A Academia Real de Dança (1661) e a Ópera de Paris","Beauchamp e as cinco posições","Lully e Molière: a comédie-ballet","As primeiras bailarinas profissionais","A notação Feuillet: escrever a dança no papel"],
+ destaques:["Ballet Royal de la Nuit (1653)","Le Bourgeois Gentilhomme (1670)","Le Triomphe de l'Amour (1681)","Chorégraphie, Raoul-Auger Feuillet (1700)","O minueto","A dança nobre de Pécour"],
+ glossario:["cinco posições","en dehors","danse noble","comédie-ballet","notação Feuillet","minueto"],
+ leitura:"Reconhecer a postura da dança nobre (tronco ereto, pés en dehors, movimentos contidos) que ainda está na base do balé."},
+
+{id:"bd04", n:4, titulo:"O século XVIII e o balé de ação", periodo:"1720 a 1800", eras:["e5"], medalha:"Medalha de Noverre",
+ resumo:"As bailarinas encurtam a saia para mostrar os pés, e Noverre defende que o balé deve contar uma história com emoção. Camargo, Marie Sallé, Angiolini e La Fille mal gardée.",
+ aulas:["Camargo e Sallé: duas maneiras de dançar","Noverre e as Cartas sobre a Dança (1760)","Angiolini, Gluck e o Don Juan","Figurino, máscaras e a reforma do palco","La Fille mal gardée (1789)"],
+ destaques:["Marie Camargo e o entrechat","Pigmalião, Marie Sallé (1734)","Don Juan, Angiolini e Gluck (1761)","Medeia e Jasão, Noverre (1763)","La Fille mal gardée, Dauberval (1789)"],
+ glossario:["balé de ação","pantomima","libreto","entrechat","cabriole","divertissement"],
+ leitura:"Separar as partes que contam a história (pantomima) das partes de dança pura (divertissement)."},
+
+{id:"bd05", n:5, titulo:"O balé romântico", periodo:"1830 a 1870", eras:["e6"], medalha:"Medalha da Sílfide",
+ resumo:"A era das sílfides e das wilis. Marie Taglioni sobe nas pontas, o tutu longo e branco aparece, e nascem La Sylphide e Giselle. Bournonville cria seu estilo na Dinamarca, e Coppélia fecha a época.",
+ aulas:["Marie Taglioni e La Sylphide (1832)","As pontas e o tutu romântico","Giselle (1841): o balé mais dançado do mundo","As estrelas: Elssler, Grisi, Cerrito e Grahn","Bournonville e a escola dinamarquesa","Coppélia (1870) e o fim do romantismo em Paris"],
+ destaques:["La Sylphide, Filippo Taglioni (1832)","La Sylphide, Bournonville (1836)","Giselle, Coralli e Perrot (1841)","La Cachucha, Fanny Elssler","Napoli, Bournonville (1842)","Pas de Quatre, Perrot (1845)","Coppélia, Saint-Léon (1870)"],
+ glossario:["sapatilha de ponta","ballet blanc","tutu romântico","wili","ballon","port de bras"],
+ leitura:"Reconhecer o estilo romântico (corpo inclinado para a frente, braços suaves, leveza) e o estilo Bournonville (pés rápidos, saltos baixos e muitos)."},
+
+{id:"bd06", n:6, titulo:"Petipa e o balé imperial russo", periodo:"1860 a 1905", eras:["e6"], medalha:"Medalha do Cisne",
+ resumo:"Em São Petersburgo, Marius Petipa cria os grandes balés de repertório com música de Tchaikovsky. O tutu prato, os 32 fouettés e o grand pas de deux, que até hoje são o coração das companhias.",
+ aulas:["Petipa chega à Rússia","Dom Quixote e La Bayadère","Tchaikovsky e A Bela Adormecida","O Quebra-Nozes e Lev Ivanov","O Lago dos Cisnes de 1895","A técnica italiana: Legnani e Cecchetti"],
+ destaques:["Dom Quixote (1869)","La Bayadère: o Reino das Sombras (1877)","A Bela Adormecida (1890)","O Quebra-Nozes (1892)","O Lago dos Cisnes, Petipa e Ivanov (1895)","Raymonda (1898)","Os 32 fouettés de Pierina Legnani"],
+ glossario:["grand pas de deux","adágio","variação","coda","fouetté","tutu prato"],
+ leitura:"Identificar as partes de um grand pas de deux e reconhecer uma variação famosa pelos primeiros compassos."},
+
+{id:"bd07", n:7, titulo:"Os Ballets Russes de Diaghilev", periodo:"1909 a 1929", eras:["e7"], medalha:"Medalha do Pássaro de Fogo",
+ resumo:"Uma companhia que juntou os melhores bailarinos, compositores e pintores do seu tempo. Fokine, Nijinsky, Pavlova, Karsavina, Stravinsky, Picasso, Nijinska e o jovem Balanchine.",
+ aulas:["Diaghilev e a temporada de Paris (1909)","Fokine e o balé de um ato","Nijinsky: o Fauno e A Sagração da Primavera","Pavlova e A Morte do Cisne","Massine, Picasso e Parade","Nijinska e o começo de Balanchine"],
+ destaques:["A Morte do Cisne, Fokine para Pavlova (1905)","Les Sylphides (1909)","O Pássaro de Fogo (1910)","Petrushka (1911)","L'Après-midi d'un faune (1912)","A Sagração da Primavera, Nijinsky (1913)","Parade (1917)","Les Noces, Nijinska (1923)","Apollon musagète, Balanchine (1928)"],
+ glossario:["balé de um ato","obra de arte total","primitivismo","cenografia","figurino de artista","Ballets Russes"],
+ leitura:"Perceber como cenário, música e figurino mudam a maneira de dançar de uma obra para outra."},
+
+{id:"bd08", n:8, titulo:"Pioneiras da dança moderna", periodo:"1890 a 1940", eras:["e6","e7"], medalha:"Medalha dos Pés Descalços",
+ resumo:"Mulheres que tiraram as sapatilhas e inventaram outra dança. Loïe Fuller e a luz, Isadora Duncan e o movimento livre, Ruth St. Denis, Mary Wigman e a dança expressionista alemã, Laban e Kurt Jooss.",
+ aulas:["Loïe Fuller: tecido, luz e eletricidade","Isadora Duncan e a dança livre","Ruth St. Denis, Ted Shawn e a Denishawn","Mary Wigman e a dança expressionista","Rudolf Laban: o estudo do movimento","Kurt Jooss e A Mesa Verde"],
+ destaques:["Dança Serpentina, Loïe Fuller","Danças de Isadora Duncan","Radha, Ruth St. Denis (1906)","Dança da Bruxa, Mary Wigman","A Mesa Verde, Kurt Jooss (1932)","A notação de Laban"],
+ glossario:["dança livre","Ausdruckstanz","notação Laban","cinesfera","peso","dança expressionista"],
+ leitura:"Comparar o peso: no balé o corpo foge do chão, na dança moderna ele se entrega ao chão."},
+
+{id:"bd09", n:9, titulo:"A dança moderna americana", periodo:"1926 a 1970", eras:["e7","e8"], medalha:"Medalha de Graham",
+ resumo:"Nos Estados Unidos, a dança moderna ganha técnicas próprias. Martha Graham e a contração, Doris Humphrey e a queda, José Limón, Katherine Dunham e as raízes afro-caribenhas, Alvin Ailey.",
+ aulas:["Martha Graham: contração e relaxamento","Doris Humphrey: queda e recuperação","José Limón","Katherine Dunham e Pearl Primus","Alvin Ailey e Revelations","A dança moderna nos musicais e no cinema"],
+ destaques:["Lamentation, Graham (1930)","Water Study, Humphrey (1928)","Appalachian Spring, Graham (1944)","Night Journey, Graham (1947)","The Moor's Pavane, Limón (1949)","Revelations, Alvin Ailey (1960)","West Side Story, Jerome Robbins (1957)"],
+ glossario:["contração e relaxamento","queda e recuperação","técnica Graham","técnica Dunham","espiral","solo"],
+ leitura:"Reconhecer a técnica Graham pela contração do tronco e diferenciá-la da técnica Limón."},
+
+{id:"bd10", n:10, titulo:"Balanchine e o balé neoclássico", periodo:"1928 a 1980", eras:["e7","e8"], medalha:"Medalha das Joias",
+ resumo:"Balanchine leva o balé para Nova York e tira dele a história: a dança vira a própria música. Ao lado dele, Jerome Robbins nos Estados Unidos e Frederick Ashton no Royal Ballet de Londres.",
+ aulas:["De Apollo à School of American Ballet","Serenade (1934)","O New York City Ballet e Stravinsky","Os balés de collant: The Four Temperaments e Agon","Jewels e as bailarinas de Balanchine","Ashton e a escola inglesa"],
+ destaques:["Serenade (1934)","The Four Temperaments (1946)","Symphony in C (1947)","Agon (1957)","Jewels (1967)","Fancy Free, Jerome Robbins (1944)","Symphonic Variations, Ashton (1946)","La Fille mal gardée, Ashton (1960)"],
+ glossario:["balé neoclássico","balé sem enredo","estilo Balanchine","musicalidade","escola inglesa","épaulement"],
+ leitura:"Reconhecer o estilo Balanchine (velocidade, quadril deslocado, braços abertos, ataque na música) e compará-lo com Petipa."},
+
+{id:"bd11", n:11, titulo:"As grandes escolas e o balé do século XX", periodo:"1920 a 1990", eras:["e7","e8"], medalha:"Medalha das Escolas",
+ resumo:"Como cada país formou seus bailarinos. O método Vaganova, Cecchetti, a escola francesa, a inglesa e a cubana. O balé soviético, as grandes estrelas e as deserções da Guerra Fria.",
+ aulas:["Agrippina Vaganova e a escola russa","Cecchetti, a Royal Academy of Dance e a escola inglesa","A escola francesa da Ópera de Paris","Alicia Alonso e a escola cubana","O balé soviético: Bolshoi e Kirov","Fonteyn, Nureyev, Makarova e Baryshnikov"],
+ destaques:["Romeu e Julieta, Lavrovsky (1940)","Spartacus, Grigorovich (1968)","Carmen Suite com Maia Plissetskaya (1967)","Marguerite and Armand, Ashton (1963)","Romeu e Julieta, MacMillan (1965)","Aula do método Vaganova"],
+ glossario:["método Vaganova","método Cecchetti","escola francesa","escola cubana","grand allegro","deserção"],
+ leitura:"Identificar a escola de uma bailarina pelos braços, pela cabeça e pela forma do arabesque."},
+
+{id:"bd12", n:12, titulo:"Pós-moderno e contemporâneo", periodo:"1950 até hoje", eras:["e8"], medalha:"Medalha do Tanztheater",
+ resumo:"Merce Cunningham e o acaso, o Judson Dance Theater e o movimento do dia a dia, o teatro-dança de Pina Bausch e o balé contemporâneo de Forsythe, Kylián, Mats Ek e Crystal Pite.",
+ aulas:["Merce Cunningham e John Cage","Judson Dance Theater e o pós-moderno","Contato improvisação","Pina Bausch e o teatro-dança","Forsythe, Kylián e Mats Ek: o balé desmontado","A dança de hoje: Naharin, Akram Khan e Crystal Pite"],
+ destaques:["Beach Birds, Cunningham (1991)","Trio A, Yvonne Rainer (1966)","Accumulation, Trisha Brown (1971)","A Sagração da Primavera, Pina Bausch (1975)","Café Müller, Pina Bausch (1978)","Giselle, Mats Ek (1982)","In the Middle, Somewhat Elevated, Forsythe (1987)","Petite Mort, Kylián (1991)","Flight Pattern, Crystal Pite (2017)"],
+ glossario:["acaso","pós-moderno","contato improvisação","teatro-dança","balé contemporâneo","Gaga"],
+ leitura:"Comparar versões da mesma obra (Giselle, A Sagração) e dizer o que cada coreógrafo mudou."},
+
+{id:"bd13", n:13, titulo:"Balé e dança no Brasil", periodo:"1927 até hoje", eras:["e7","e8"], medalha:"Medalha do Municipal",
+ resumo:"Da escola de Maria Olenewa no Theatro Municipal do Rio às companhias de hoje. Ballet Stagium, Grupo Corpo, Cisne Negro, Deborah Colker, a Escola Bolshoi de Joinville, as estrelas brasileiras no exterior e as danças populares.",
+ aulas:["Maria Olenewa e o Theatro Municipal do Rio de Janeiro","O Ballet do IV Centenário e o balé em São Paulo","Ballet Stagium e a dança com temas brasileiros","Grupo Corpo, Cisne Negro e Deborah Colker","Joinville: o festival e a Escola Bolshoi","Estrelas brasileiras e as danças populares"],
+ destaques:["Escola de dança do Theatro Municipal (1927)","Kuarup, Ballet Stagium (1977)","Parabelo, Grupo Corpo (1997)","Benguelê, Grupo Corpo (1998)","Velox, Deborah Colker (1995)","Escola do Teatro Bolshoi no Brasil (2000)","Festival de Dança de Joinville","Frevo"],
+ glossario:["companhia oficial","corpo de baile","Grupo Corpo","Festival de Joinville","frevo","maracatu"],
+ leitura:"Reconhecer o que é brasileiro numa coreografia: ritmo, gesto, música e tema."}
+];
