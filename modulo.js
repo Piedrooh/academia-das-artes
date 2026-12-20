@@ -266,10 +266,10 @@ function telaDesafio(){
   const p = meu()[ID];
   const wrap = h('div',{class:'mbody desafio'});
   const inicio = ()=>{
-    wrap.replaceChildren(
+    wrap.replaceChildren(...[
       P('p', DADOS.desafioIntro || `São ${qs.length} perguntas com obras que não apareceram nas aulas. Acerte ${minimo} na primeira tentativa para ganhar a **${META.medalha}**.`, 'mintro'),
       p.melhor!=null? P('p', `Seu melhor resultado: **${p.melhor} de ${qs.length}**.` + (p.medalha?' Medalha conquistada.':''), 'mintro') : null,
-      h('div',{class:'mnext'}, h('button',{type:'button', class:'btn gold big', onclick:()=>rodada(0,0)}, p.melhor!=null? 'Tentar de novo' : 'Começar o desafio')));
+      h('div',{class:'mnext'}, h('button',{type:'button', class:'btn gold big', onclick:()=>rodada(0,0)}, p.melhor!=null? 'Tentar de novo' : 'Começar o desafio'))].filter(Boolean));
   };
   const rodada = (i, pts)=>{
     if(i>=qs.length) return fim(pts);
