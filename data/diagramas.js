@@ -3,15 +3,16 @@
 (function(){
 'use strict';
 // um pé visto de cima, com o calcanhar na origem e os dedos para a direita
-const PE = 'M0,0 C0,-9 11,-12 28,-12 C48,-12 62,-8 62,0 C62,8 48,12 28,12 C11,12 0,9 0,0Z';
+const PE = 'M8,-7 L44,-12 C56,-13 63,-7 63,0 C63,7 56,13 44,12 L8,7 C3,7 0,4 0,0 C0,-4 3,-7 8,-7Z';
 function pe(x, y, dir, frente){
   const s = dir<0 ? -1 : 1;
-  return `<path d="${PE}" transform="translate(${x},${y}) scale(${s},1)" fill="${frente?'#e4a6b1':'#f7dfe3'}" stroke="#a4546a" stroke-width="1.6"/>`;
+  return `<g transform="translate(${x},${y}) scale(${s},1)"><path d="${PE}" fill="${frente?'#e4a6b1':'#f7dfe3'}" stroke="#a4546a" stroke-width="1.6"/>`+
+    `<circle cx="7" cy="0" r="2.6" fill="#a4546a"/></g>`;
 }
 // posições: [pé de trás/esquerdo, pé da frente/direito], centro do quadro em 100,70
 const POS = {
   1: [[98,70,-1,false],[102,70,1,true]],
-  2: [[70,70,-1,false],[130,70,1,true]],
+  2: [[76,70,-1,false],[124,70,1,true]],
   3: [[131,58,-1,false],[100,82,1,true]],
   4: [[131,40,-1,false],[69,100,1,true]],
   5: [[131,58,-1,false],[69,82,1,true]]
@@ -19,19 +20,18 @@ const POS = {
 const NOME = {1:'1ª posição',2:'2ª posição',3:'3ª posição',4:'4ª posição',5:'5ª posição'};
 function quadroPe(n, ox, rotulo){
   const [a,b] = POS[n];
-  return `<g transform="translate(${ox},0)">${pe(...a)}${pe(...b)}`+
-    (rotulo? `<text x="100" y="168" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="22" fill="#4b3443">${NOME[n]}</text>` : '')+`</g>`;
+  return `<g transform="translate(${ox},0)"><g transform="translate(100,70) scale(1.25) translate(-100,-70)">${pe(...a)}${pe(...b)}</g>`+
+    (rotulo? `<text x="100" y="172" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="22" fill="#4b3443">${NOME[n]}</text>` : '')+`</g>`;
 }
 const ROT = '<text x="{x}" y="{y}" text-anchor="middle" font-family="EB Garamond,serif" font-style="italic" font-size="14" fill="#7b6372">{t}</text>';
 function svg(vb, corpo, titulo){
   return `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${titulo}"><title>${titulo}</title>${corpo}</svg>`;
 }
 const D = {};
-D['pes'] = svg('0 0 1000 190', [1,2,3,4,5].map((n,i)=>quadroPe(n, i*200, true)).join('') +
-  ROT.replace('{x}',500).replace('{y}',186).replace('{t}','vistas de cima · o pé rosa mais forte é o da frente, a plateia fica embaixo'),
+D['pes'] = svg('0 0 1000 182', [1,2,3,4,5].map((n,i)=>quadroPe(n, i*200, true)).join(''),
   'As cinco posições dos pés vistas de cima');
 for(const n of [1,2,3,4,5]){
-  D['pe'+n] = svg('0 0 200 150', quadroPe(n, 0, false) + ROT.replace('{x}',100).replace('{y}',146).replace('{t}','vista de cima, plateia embaixo'), 'Uma posição dos pés vista de cima');
+  D['pe'+n] = svg('-20 0 240 160', quadroPe(n, 0, false) + ROT.replace('{x}',100).replace('{y}',154).replace('{t}','vista de cima, plateia embaixo'), 'Uma posição dos pés vista de cima');
 }
 
 // braços, vista de frente
@@ -43,7 +43,7 @@ function boneco(bracos){
 const BR = {
   bas:   ['M80,72 C64,102 76,142 95,152 M120,72 C136,102 124,142 105,152','Preparatória (bras bas)'],
   prim:  ['M80,72 C60,94 68,122 95,120 M120,72 C140,94 132,122 105,120','Primeira'],
-  seg:   ['M80,72 C60,78 40,86 20,92 M120,72 C140,78 160,86 180,92','Segunda'],
+  seg:   ['M80,72 C62,72 42,78 22,94 M120,72 C138,72 158,78 178,94','Segunda'],
   haut:  ['M80,72 C58,52 72,10 95,10 M120,72 C142,52 128,10 105,10','Em cima (en haut)']
 };
 const ordem = ['bas','prim','seg','haut'];

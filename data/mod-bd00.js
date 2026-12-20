@@ -9,7 +9,7 @@ aulas: [
   resumo: 'As cinco posições, o en dehors e as posições básicas dos braços.',
   blocos: [
     {t:'p', x:'Quase todo passo do balé começa e termina numa das **cinco posições dos pés**. Elas foram organizadas na corte de Luís XIV, no fim do século XVII, pelo mestre de dança Pierre Beauchamp, e publicadas em 1700 por Raoul-Auger Feuillet. Mais de trezentos anos depois, são as mesmas.'},
-    {t:'svg', id:'pes', leg:'As cinco posições dos pés, vistas de cima. Nas posições cruzadas, o pé mais escuro é o da frente.'},
+    {t:'svg', id:'pes', leg:'As cinco posições dos pés, vistas de cima, com a plateia embaixo. O ponto marca o calcanhar; o pé mais escuro é o da frente.'},
     {t:'lista', itens:[
       '**Primeira:** calcanhares juntos, pés abertos para fora.',
       '**Segunda:** pés abertos para fora e afastados, mais ou menos um pé de distância entre os calcanhares.',
