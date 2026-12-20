@@ -88,6 +88,9 @@ function topo(){
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'trilhas'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Índice'),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'));
   const hero = h('section',{class:'hero'},
+    h('figure',{class:'quadro'},
+      h('img',{src:'img/camargo-lancret.webp', alt:'Pintura rococó: a bailarina Marie Camargo dança num jardim, de vestido branco bordado de flores, cercada de músicos e convidados', width:1387, height:992}),
+      h('figcaption',{}, 'Nicolas Lancret, La Camargo Dançando, c. 1730')),
     h('div',{class:'txt'},
       h('div',{class:'kick'}, `Curso completo · ${nAv+nBd} módulos`),
       h('h1',{}, 'A história da arte, ', h('em',{},'do primeiro traço ao palco')),
@@ -95,7 +98,7 @@ function topo(){
       h('div',{class:'crow'},
         h('button',{class:'btn gold big', type:'button', onclick:()=>abrir(TODOS.find(m=>m.id==='av00'))}, 'Começar pelo Módulo 0'),
         h('button',{class:'btn rose big', type:'button', onclick:()=>{mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Ver a linha do tempo'))),
-    h('div',{class:'art','aria-hidden':'true'}, arte()));
+    h('div',{class:'moldura','aria-hidden':'true'}));
   const nums = h('div',{class:'stats'},
     stat(nAv,'módulos de artes visuais','av'), stat(nBd,'módulos de balé e dança','bd'),
     stat(aulas,'aulas'), stat(obras,'obras e coreografias em destaque'));
@@ -103,33 +106,17 @@ function topo(){
 }
 function stat(n, rot, cls){ return h('div',{class:'stat '+(cls||'')}, h('b',{},n), h('span',{},rot)); }
 
-/* moldura dourada com arco clássico e a linha de uma bailarina em arabesque */
-function arte(){
+/* floreio rococó (volutas simétricas) usado entre as seções */
+function floreio(){
   const ns='http://www.w3.org/2000/svg';
-  const svg=document.createElementNS(ns,'svg'); svg.setAttribute('viewBox','0 0 320 300'); svg.setAttribute('class','artsvg');
-  svg.innerHTML = `
-  <defs>
-    <linearGradient id="g-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#e2b23f"/><stop offset="1" stop-color="#9c6d12"/></linearGradient>
-    <linearGradient id="g-ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f7a"/><stop offset="1" stop-color="#6b4fd1"/></linearGradient>
-    <linearGradient id="g-rosa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd1e4"/><stop offset="1" stop-color="#ff8fbf"/></linearGradient>
-  </defs>
-  <rect x="34" y="22" width="190" height="236" rx="4" fill="url(#g-ouro)"/>
-  <rect x="48" y="36" width="162" height="208" fill="url(#g-ceu)"/>
-  <circle cx="129" cy="112" r="30" fill="#ffd36b" opacity=".92"/>
-  <path d="M70 244 V150 A59 59 0 0 1 188 150 V244" fill="none" stroke="#f6e3b0" stroke-width="5"/>
-  <path d="M86 244 V156 A43 43 0 0 1 172 156 V244" fill="none" stroke="#f6e3b0" stroke-width="2" opacity=".6"/>
-  <rect x="48" y="226" width="162" height="18" fill="#1b1f63" opacity=".55"/>
-  <g stroke="#f6e3b0" stroke-width="3" opacity=".9"><line x1="62" y1="244" x2="62" y2="160"/><line x1="196" y1="244" x2="196" y2="160"/></g>
-  <path d="M8 286 C 70 250, 120 300, 182 262 S 288 214, 312 246" fill="none" stroke="url(#g-rosa)" stroke-width="5" stroke-linecap="round"/>
-  <g fill="none" stroke="url(#g-rosa)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="262" cy="72" r="11" fill="#ffd1e4" stroke="none"/>
-    <path d="M262 84 L258 132"/>
-    <path d="M260 96 C 240 86, 226 70, 222 56"/>
-    <path d="M261 96 C 280 90, 298 80, 308 70"/>
-    <path d="M258 132 L 256 196"/>
-    <path d="M258 132 C 278 128, 296 120, 312 104"/>
-  </g>
-  <path d="M236 138 Q 258 120 284 134 Q 262 150 236 138 Z" fill="#ffd1e4" opacity=".85"/>`;
+  const svg=document.createElementNS(ns,'svg'); svg.setAttribute('viewBox','0 0 240 30'); svg.setAttribute('class','floreio'); svg.setAttribute('aria-hidden','true');
+  svg.innerHTML = '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">'
+    + '<path d="M120 15 C 104 3, 86 3, 80 13 C 76 20, 84 25, 90 20 C 94 16, 90 11, 86 13"/>'
+    + '<path d="M120 15 C 136 3, 154 3, 160 13 C 164 20, 156 25, 150 20 C 146 16, 150 11, 154 13"/>'
+    + '<path d="M80 15 C 60 15, 40 9, 6 15" opacity=".7"/><path d="M160 15 C 180 15, 200 9, 234 15" opacity=".7"/>'
+    + '<path d="M120 15 C 112 22, 104 25, 98 24" opacity=".6"/><path d="M120 15 C 128 22, 136 25, 142 24" opacity=".6"/></g>'
+    + '<path d="M120 7 L124 15 L120 23 L116 15 Z" fill="#d9a9b3" stroke="currentColor" stroke-width="1"/>'
+    + '<circle cx="6" cy="15" r="2" fill="currentColor"/><circle cx="234" cy="15" r="2" fill="currentColor"/>';
   return svg;
 }
 
@@ -173,7 +160,7 @@ function trilhas(){
     total += res.length;
     if(q && !res.length) continue;
     frag.append(
-      h('h2',{class:'sec '+k}, h('span',{class:'tag'}, k==='av'?'Trilha 1':'Trilha 2'), t.nome, h('small',{}, `${mods.length} módulos`)),
+      h('div',{class:'sechead '+k}, floreio(), h('span',{class:'tag'}, k==='av'?'Primeira trilha':'Segunda trilha'), h('h2',{class:'sec'}, t.nome, h('small',{}, `${mods.length} módulos`))),
       q? null : h('p',{class:'secdesc'}, t.desc),
       h('div',{class:'cards'}, res.map(([m,a])=>card(m,a))));
   }
@@ -262,7 +249,7 @@ function abrir(m){
 /* ---------- rodapé ---------- */
 function medalhas(){
   return h('section',{class:'galeria'},
-    h('h2',{class:'sec'}, 'Galeria de medalhas', h('small',{}, `0 de ${TODOS.length}`)),
+    h('div',{class:'sechead'}, floreio(), h('span',{class:'tag'}, 'suas conquistas'), h('h2',{class:'sec'}, 'Galeria de medalhas', h('small',{}, `0 de ${TODOS.length}`))),
     h('div',{class:'rowm'}, TODOS.map(m=>h('button',{type:'button', class:'mbtn', title:`${m.medalha} · ${m.titulo}`, 'aria-label':`${m.medalha}, ${m.titulo}`, onclick:()=>abrir(m)}, medalha(m,'sm')))));
 }
 function como(){
@@ -276,7 +263,7 @@ function como(){
       h('li',{}, h('b',{},'Desafio final. '), 'Obras e coreografias novas para reconhecer. Acertou, ganha a medalha do módulo.')));
 }
 function nota(){
-  return h('div',{class:'note'}, 'Índice do curso, versão 1. Os módulos ainda vão ser montados, um de cada vez. As imagens virão de acervos abertos de museus, em domínio público, como o Metropolitan Museum, o Rijksmuseum, a National Gallery of Art e o Art Institute of Chicago. Os trechos de balé virão de vídeos publicados pelas próprias companhias.');
+  return h('div',{class:'note'}, 'Índice do curso, versão 1. Os módulos ainda vão ser montados, um de cada vez. As imagens virão de acervos abertos de museus, em domínio público, como o Metropolitan Museum, o Rijksmuseum, a National Gallery of Art e o Art Institute of Chicago. Os trechos de balé virão de vídeos publicados pelas próprias companhias. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público).');
 }
 
 /* ---------- tela ---------- */
