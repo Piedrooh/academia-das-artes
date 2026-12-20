@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>busca</title>
+<style>body{font:13px sans-serif;margin:8px}h3{margin:10px 0 4px;font-size:14px;background:#eee}.r{display:inline-block;width:230px;vertical-align:top;margin:2px}.r img{max-width:220px;max-height:140px;display:block}</style></head><body><div id="o"></div>
+<script>
+const qs=new URLSearchParams(location.search).getAll('q');const o=document.getElementById('o');
+const strip=s=>String(s||'').replace(/<[^>]*>/g,'').trim().slice(0,60);
+(async()=>{for(const q of qs){const u='https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='+encodeURIComponent(q)+'&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=220&format=json&origin=*';
+const j=await (await fetch(u)).json();const h=document.createElement('h3');h.textContent='Q: '+q;o.append(h);
+const ps=Object.values((j.query||{}).pages||{}).sort((a,b)=>a.index-b.index);
+for(const p of ps){const ii=(p.imageinfo||[{}])[0],m=ii.extmetadata||{};const d=document.createElement('div');d.className='r';
+const im=document.createElement('img');im.src=ii.thumburl||'';d.append(im);const t=document.createElement('div');
+t.textContent=p.index+' | '+p.title.replace('File:','')+' | '+strip(m.LicenseShortName&&m.LicenseShortName.value)+' | '+ii.width+'x'+ii.height;d.append(t);o.append(d);}}})();
+</script></body></html>
