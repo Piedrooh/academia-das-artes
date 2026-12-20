@@ -6,7 +6,7 @@ window.MOD_AV = [
 {id:"av00", n:0, titulo:"Como ler uma obra de arte", periodo:"Antes de começar", eras:[], medalha:"Olhar treinado",
  resumo:"O módulo de primeiros passos. Antes da história, as ferramentas: o que olhar num quadro, numa escultura ou num prédio, e as perguntas que servem para qualquer época.",
  aulas:["Linha, forma, cor, luz e textura","Composição: equilíbrio, ritmo e ponto focal","Espaço e perspectiva: como a profundidade é criada","Materiais e técnicas: afresco, têmpera, óleo, gravura, mosaico, mármore e bronze","Iconografia: símbolos, atributos e histórias escondidas","Contexto: quem encomendou, para onde e para quê"],
- destaques:["Os Embaixadores, Holbein (iconografia)","Escola de Atenas, Rafael (perspectiva)","A Noite Estrelada, Van Gogh (cor e pincelada)","Davi, Michelangelo (escultura)","A Grande Onda de Kanagawa, Hokusai (composição)","Abaporu, Tarsila do Amaral (proporção)"],
+ destaques:["Os Embaixadores, Holbein (iconografia)","Escola de Atenas, Rafael (perspectiva)","A Noite Estrelada, Van Gogh (cor e pincelada)","A Grande Onda de Kanagawa, Hokusai (composição)","Moça com Brinco de Pérola, Vermeer (contexto)","O Nascimento de Vênus, Botticelli (têmpera)","Perseu, Canova (escultura em mármore)"],
  glossario:["composição","ponto de fuga","claro-escuro","iconografia","suporte","técnica mista"],
  leitura:"Descrever uma obra em quatro passos: o que se vê, como foi feito, o que significa e por que foi feito assim."},
 

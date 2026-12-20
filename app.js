@@ -29,6 +29,12 @@ const TODOS = [...TRILHAS.av.mods.map(m=>({...m,t:'av'})), ...TRILHAS.bd.mods.ma
 const ERAS = window.ERAS||[];
 const eraNome = id => (ERAS.find(e=>e.id===id)||{}).nome || '';
 const num = m => String(m.n).padStart(2,'0');
+/* módulos já montados (têm página própria) e progresso salvo pela página do módulo */
+const PRONTOS = ['av00','av01','bd00','bd01'];
+const pronto = m => PRONTOS.includes(m.id);
+const linkMod = m => 'modulo.html?m='+m.id;
+let PROG = {}; try{ PROG = JSON.parse(localStorage.getItem('aa-prog')||'{}')||{}; }catch(e){}
+const ganhou = m => !!(PROG[m.id] && PROG[m.id].medalha);
 const codigo = m => (m.t==='av'?'AV':'BD')+' '+num(m);
 
 let ui = {view:'trilhas', filtro:'tudo', busca:''};
@@ -55,13 +61,14 @@ function achou(m, q){
 
 /* ---------- peças ---------- */
 function medalha(m, size){
-  return h('span',{class:`medal ${m.t} ${size||''}`, title:`${m.medalha} · ainda não conquistada`, 'aria-label':`${m.medalha}, ainda não conquistada`},
+  const g = ganhou(m), st = g? 'conquistada' : 'ainda não conquistada';
+  return h('span',{class:`medal ${m.t} ${size||''}${g?' ganha':''}`, title:`${m.medalha} · ${st}`, 'aria-label':`${m.medalha}, ${st}`},
     h('span',{class:'mn'}, m.n===0?'0':m.n));
 }
 
 function card(m, extra){
   const t = TRILHAS[m.t];
-  return h('button',{class:`card ${m.t}${m.n===0?' zero':''}`, type:'button', onclick:()=>abrir(m), 'aria-label':`${codigo(m)}: ${m.titulo}. Ver o conteúdo do módulo`},
+  return h('button',{class:`card ${m.t}${m.n===0?' zero':''}${pronto(m)?' pronto':''}`, type:'button', onclick:()=>abrir(m), 'aria-label':`${codigo(m)}: ${m.titulo}. Ver o conteúdo do módulo`},
     h('div',{class:'ctop'},
       h('span',{class:'lvl'}, m.n===0? `${t.curto} · primeiros passos` : `Módulo ${num(m)}`),
       medalha(m)),
@@ -71,7 +78,7 @@ function card(m, extra){
     extra && extra.trechos && extra.trechos.length? h('div',{class:'hit'}, h('b',{},'Encontrado em '+extra.onde.join(', ')+': '), extra.trechos.join(' · ')) : null,
     h('div',{class:'foot'},
       h('span',{class:'meta'}, `${m.aulas.length} aulas · ${m.destaques.length} ${m.t==='bd'?'obras e coreografias':'obras'} em destaque`),
-      h('span',{class:'ver'}, 'Ver conteúdo'))
+      pronto(m)? h('span',{class:'ver disp'}, 'Disponível') : h('span',{class:'ver'}, 'Ver conteúdo'))
   );
 }
 
@@ -96,7 +103,7 @@ function topo(){
       h('h1',{}, 'A história da arte, ', h('em',{},'do primeiro traço ao palco')),
       h('p',{}, 'Duas trilhas que caminham juntas numa linha do tempo: as artes visuais, da caverna à arte contemporânea, e o balé e a dança, dos rituais antigos ao contemporâneo. Cada módulo tem aulas de tamanho médio, obras analisadas a fundo, glossário, flashcards e um desafio final que vale uma medalha.'),
       h('div',{class:'crow'},
-        h('button',{class:'btn gold big', type:'button', onclick:()=>abrir(TODOS.find(m=>m.id==='av00'))}, 'Começar pelo Módulo 0'),
+        h('a',{class:'btn gold big', href:'modulo.html?m=av00'}, 'Começar pelo Módulo 0'),
         h('button',{class:'btn rose big', type:'button', onclick:()=>{mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Ver a linha do tempo'))),
     h('div',{class:'moldura','aria-hidden':'true'}));
   const nums = h('div',{class:'stats'},
@@ -229,7 +236,7 @@ function abrir(m){
         h('section',{},
           h('h4',{}, m.t==='bd'?'Obras e coreografias em destaque':'Obras em destaque'),
           h('ul',{class:'obras'}, m.destaques.map(d=>h('li',{},d))),
-          h('p',{class:'mais'}, 'O módulo completo terá de 10 a 20 '+(m.t==='bd'?'obras e coreografias':'obras')+' analisadas, com '+(m.t==='bd'?'trechos de apresentações em vídeo.':'imagens de acervos abertos de museus.')))),
+          pronto(m)? null : h('p',{class:'mais'}, 'O módulo completo terá de 10 a 20 '+(m.t==='bd'?'obras e coreografias':'obras')+' analisadas, com '+(m.t==='bd'?'trechos de apresentações em vídeo.':'imagens de acervos abertos de museus.')))),
       h('section',{class:'pratica'},
         h('div',{}, h('h4',{},'Leitura guiada'), h('p',{}, m.leitura)),
         h('div',{}, h('h4',{},'Glossário e flashcards'), h('div',{class:'gl'}, m.glossario.map(g=>h('span',{},g))), h('p',{class:'mais'},'Mais termos entram com as aulas.')),
@@ -239,7 +246,9 @@ function abrir(m){
       mesmaEpoca.length? h('section',{class:'cruza'},
         h('h4',{}, 'Na mesma época, na trilha de '+TRILHAS[outra].nome.toLowerCase()),
         h('div',{class:'cz'}, mesmaEpoca.map(x=>h('button',{type:'button', class:'mini '+x.t, onclick:()=>{ fechar(); abrir(x); }}, medalha(x,'sm'), h('span',{class:'mt'}, h('b',{},x.titulo), h('small',{},x.periodo)))))) : null,
-      h('div',{class:'mfoot'}, h('span',{class:'breve'}, 'Este módulo ainda vai ser montado'), h('button',{type:'button', class:'btn gold', onclick:fechar}, 'Voltar ao índice'))
+      pronto(m)
+        ? h('div',{class:'mfoot'}, h('span',{class:'breve'}, ganhou(m)? 'Medalha conquistada. Pode rever quando quiser.' : 'Módulo disponível'), h('a',{class:'btn gold', href:linkMod(m)}, ganhou(m)? 'Rever o módulo' : 'Abrir módulo'))
+        : h('div',{class:'mfoot'}, h('span',{class:'breve'}, 'Este módulo ainda vai ser montado'), h('button',{type:'button', class:'btn gold', onclick:fechar}, 'Voltar ao índice'))
     ));
   document.body.append(box); document.body.classList.add('modal');
   document.addEventListener('keydown', tecla);
@@ -249,7 +258,7 @@ function abrir(m){
 /* ---------- rodapé ---------- */
 function medalhas(){
   return h('section',{class:'galeria'},
-    h('div',{class:'sechead'}, floreio(), h('span',{class:'tag'}, 'suas conquistas'), h('h2',{class:'sec'}, 'Galeria de medalhas', h('small',{}, `0 de ${TODOS.length}`))),
+    h('div',{class:'sechead'}, floreio(), h('span',{class:'tag'}, 'suas conquistas'), h('h2',{class:'sec'}, 'Galeria de medalhas', h('small',{}, `${TODOS.filter(ganhou).length} de ${TODOS.length}`))),
     h('div',{class:'rowm'}, TODOS.map(m=>h('button',{type:'button', class:'mbtn', title:`${m.medalha} · ${m.titulo}`, 'aria-label':`${m.medalha}, ${m.titulo}`, onclick:()=>abrir(m)}, medalha(m,'sm')))));
 }
 function como(){
@@ -263,7 +272,7 @@ function como(){
       h('li',{}, h('b',{},'Desafio final. '), 'Obras e coreografias novas para reconhecer. Acertou, ganha a medalha do módulo.')));
 }
 function nota(){
-  return h('div',{class:'note'}, 'Índice do curso, versão 1. Os módulos ainda vão ser montados, um de cada vez. As imagens virão de acervos abertos de museus, em domínio público, como o Metropolitan Museum, o Rijksmuseum, a National Gallery of Art e o Art Institute of Chicago. Os trechos de balé virão de vídeos publicados pelas próprias companhias. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público).');
+  return h('div',{class:'note'}, 'Já disponíveis: o Módulo 0 e o Módulo 1 das duas trilhas. Os outros vão ser montados, um de cada vez. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público).');
 }
 
 /* ---------- tela ---------- */

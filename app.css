@@ -146,6 +146,15 @@ h2.sec small{display:block;font-family:var(--disp);font-weight:600;font-style:it
 .medal.sm{width:32px;height:32px}.medal.sm .mn{font-size:14px}.medal.sm::before{inset:4px}
 .medal.lg{width:62px;height:62px}.medal.lg .mn{font-size:26px}.medal.lg::before{inset:7px}
 
+/* medalha conquistada (também usada no índice) */
+.medal.ganha{background:radial-gradient(circle at 35% 30%,#fff9e2,#f1d98d 45%,#c7993a 80%,#9a7222);box-shadow:0 0 0 3px #e9cf7f,0 0 0 4px #8b6820,0 0 18px rgba(232,209,143,.9),0 3px 8px rgba(95,70,60,.25)}
+.medal.ganha .mn{color:#5a3f0f;text-shadow:0 1px 0 rgba(255,246,214,.8)}
+.medal.bd.ganha{background:radial-gradient(circle at 35% 30%,#fff5f6,#f2c4cc 45%,#cf8796 80%,#a4546a)}
+.medal.bd.ganha .mn{color:#5a2636}
+.card.pronto{border-color:var(--gold3)}
+.card .ver.disp{background:var(--gilt);color:#3d2a12;padding:2px 12px;border-radius:99px;box-shadow:0 1px 4px rgba(139,104,32,.3)}
+.card.bd .ver.disp{background:linear-gradient(180deg,#fbe9ec,#eab8c1);color:#5a2636}
+
 /* linha do tempo */
 .tl{position:relative;margin-top:10px;padding-left:30px}
 .tl::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;background:repeating-linear-gradient(180deg,var(--gold) 0 10px,transparent 10px 15px)}
