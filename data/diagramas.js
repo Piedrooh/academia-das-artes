@@ -20,7 +20,7 @@ const POS = {
 const NOME = {1:'1ª posição',2:'2ª posição',3:'3ª posição',4:'4ª posição',5:'5ª posição'};
 function quadroPe(n, ox, rotulo){
   const [a,b] = POS[n];
-  return `<g transform="translate(${ox},0)"><g transform="translate(100,70) scale(1.25) translate(-100,-70)">${pe(...a)}${pe(...b)}</g>`+
+  return `<g transform="translate(${ox},0)"><g transform="translate(100,70) scale(1.15) translate(-100,-70)">${pe(...a)}${pe(...b)}</g>`+
     (rotulo? `<text x="100" y="172" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="22" fill="#4b3443">${NOME[n]}</text>` : '')+`</g>`;
 }
 const ROT = '<text x="{x}" y="{y}" text-anchor="middle" font-family="EB Garamond,serif" font-style="italic" font-size="14" fill="#7b6372">{t}</text>';
@@ -28,7 +28,7 @@ function svg(vb, corpo, titulo){
   return `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${titulo}"><title>${titulo}</title>${corpo}</svg>`;
 }
 const D = {};
-D['pes'] = svg('0 0 1000 182', [1,2,3,4,5].map((n,i)=>quadroPe(n, i*200, true)).join(''),
+D['pes'] = svg('0 0 1075 182', [1,2,3,4,5].map((n,i)=>quadroPe(n, i*215+7, true)).join(''),
   'As cinco posições dos pés vistas de cima');
 for(const n of [1,2,3,4,5]){
   D['pe'+n] = svg('-20 0 240 160', quadroPe(n, 0, false) + ROT.replace('{x}',100).replace('{y}',154).replace('{t}','vista de cima, plateia embaixo'), 'Uma posição dos pés vista de cima');
