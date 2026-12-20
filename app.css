@@ -152,7 +152,7 @@ h2.sec small{display:block;font-family:var(--disp);font-weight:600;font-style:it
 .medal.bd.ganha{background:radial-gradient(circle at 35% 30%,#fff5f6,#f2c4cc 45%,#cf8796 80%,#a4546a)}
 .medal.bd.ganha .mn{color:#5a2636}
 .card.pronto{border-color:var(--gold3)}
-.card .ver.disp{background:var(--gilt);color:#3d2a12;padding:2px 12px;border-radius:99px;box-shadow:0 1px 4px rgba(139,104,32,.3)}
+.card .ver.disp{background:var(--gilt);color:#3d2a12;padding:2px 12px;margin-right:16px;border-radius:99px;box-shadow:0 1px 4px rgba(139,104,32,.3)}
 .card.bd .ver.disp{background:linear-gradient(180deg,#fbe9ec,#eab8c1);color:#5a2636}
 
 /* linha do tempo */
