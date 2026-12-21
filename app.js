@@ -30,7 +30,7 @@ const ERAS = window.ERAS||[];
 const eraNome = id => (ERAS.find(e=>e.id===id)||{}).nome || '';
 const num = m => String(m.n).padStart(2,'0');
 /* módulos já montados (têm página própria) e progresso salvo pela página do módulo */
-const PRONTOS = ['av00','av01','av02','av03','av04','av05','av06','av07','av08','av09','bd00','bd01','bd02','bd03','bd04','bd05','bd06','bd07','bd08','bd09'];
+const PRONTOS = ['av00','av01','av02','av03','av04','av05','av06','av07','av08','av09','av10','av11','bd00','bd01','bd02','bd03','bd04','bd05','bd06','bd07','bd08','bd09','bd10','bd11'];
 const pronto = m => PRONTOS.includes(m.id);
 const linkMod = m => 'modulo.html?m='+m.id;
 let PROG = {}; try{ PROG = JSON.parse(localStorage.getItem('aa-prog')||'{}')||{}; }catch(e){}
