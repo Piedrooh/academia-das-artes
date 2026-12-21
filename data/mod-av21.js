@@ -12,7 +12,7 @@ aulas: [
     {t:'h', x:'Um pintor do teatro'},
     {t:'p', x:'**Antoine Watteau** (1684 a 1721) nasceu em Valenciennes, no norte da França, e chegou pobre a Paris. Trabalhou com Claude Gillot, pintor de cenas de teatro, e com decoradores de interiores. Daí vem o seu amor pelos atores da **commedia dell\'arte**, como Pierrot e Arlequim, que ele pintou muitas vezes.'},
     {t:'img', obra:'citera'},
-    {t:'p', x:'Em 1717 ele apresentou à Academia Real a **Peregrinação à Ilha de Citera**. Casais elegantes, num fim de tarde dourado, se preparam para embarcar (ou voltar) da ilha de Vênus, a deusa do amor. A Academia não sabia em que categoria colocar o quadro e criou uma nova para ele: a **festa galante** (fête galante).'},
+    {t:'p', x:'Em 1717 ele apresentou à Academia Real a **Peregrinação à Ilha de Citera**. Casais elegantes, num fim de tarde dourado, se preparam para embarcar rumo à ilha de Vênus, a deusa do amor, ou talvez para deixá-la. A Academia não sabia em que categoria colocar o quadro e criou uma nova para ele: a **festa galante** (fête galante).'},
     {t:'p', x:'As festas galantes mostram nobres em parques, conversando, tocando música e dançando, num clima de sonho e um pouco de melancolia. Os corpos se inclinam, giram e se oferecem a mão como num **minueto**, a dança de corte da época. Watteau morreu de tuberculose aos 36 anos, mas o gênero que inventou atravessou o século.'},
     {t:'cur', x:'Os gestos dos casais de Watteau lembram passos de dança: a reverência, a mão estendida, o corpo em leve torção. Quem faz balé reconhece o mesmo cuidado com o épaulement, a posição dos ombros em relação ao quadril.'}
   ],
@@ -144,7 +144,7 @@ leitura: [
     {q:'Passo 3, o que significa. Que valor a cena exalta?', opcoes:['O prazer e o amor','O sacrifício pela pátria','A vida no campo','A riqueza da corte'], certa:1, dica:'Os irmãos juram lutar até a morte por Roma.', explica:'A **virtude cívica**, o dever acima dos sentimentos, é o centro da obra.'},
     {q:'Passo 4, contexto. Que acontecimento veio poucos anos depois e deu nova leitura ao quadro?', opcoes:['A descoberta de Pompeia','A morte de Luís XIV','A fundação da Academia','A Revolução Francesa'], certa:3, dica:'Começou em 1789.', explica:'Com a **Revolução Francesa**, a mensagem de sacrifício pela pátria ganhou tom político.'}
    ]},
-  {obra:'psique', titulo:'Psiquê e Amor de Canova', intro:'Uma escultura feita para ser vista girando em volta dela.',
+  {obra:'psique', titulo:'Psiquê e Amor de Canova', intro:'Uma escultura feita para ser vista de todos os lados, por quem anda em volta dela.',
    passos:[
     {q:'Passo 1, o que se vê. Que forma os dois corpos e as asas desenham juntos?', opcoes:['Um X','Uma linha reta vertical','Um quadrado','Uma pirâmide fechada'], certa:0, dica:'Siga as diagonais das asas e do corpo de Psiquê.', explica:'As diagonais se cruzam formando um **X**, que dá dinamismo à cena.'},
     {q:'Passo 2, como foi feito. O que dá ao mármore a aparência de pele?', opcoes:['Pintura cor-de-rosa por cima','Uma camada de cera colorida','O polimento cuidadoso da superfície','O uso de bronze no lugar do mármore'], certa:2, dica:'Pense no acabamento da pedra.', explica:'Canova **polia** o mármore por longo tempo até a superfície ficar suave como pele.'},
@@ -182,6 +182,6 @@ desafio: [
   {q:'Qual pintor foi o favorito de Madame de Pompadour e criou cenários para a Ópera de Paris?', opcoes:['Ingres','François Boucher','David','Canova'], certa:1, explica:'**Boucher** foi o pintor de Pompadour e Primeiro Pintor do Rei a partir de 1765.'},
   {q:'Que coreógrafo defendeu o ballet d\'action nas Cartas sobre a dança, de 1760?', opcoes:['Jean-Georges Noverre','Marius Petipa','Pierre Beauchamp','August Bournonville'], certa:0, explica:'**Noverre** queria um balé que contasse histórias com gestos expressivos, sem máscaras.'},
   {q:'Qual é a ordem cronológica correta?', opcoes:['A Grande Odalisca, O Balanço, O Juramento dos Horácios','O Juramento dos Horácios, Peregrinação à Ilha de Citera, A Grande Odalisca','O Balanço, A Grande Odalisca, Peregrinação à Ilha de Citera','Peregrinação à Ilha de Citera, O Balanço, O Juramento dos Horácios'], certa:3, explica:'Citera (1717), O Balanço (c. 1767), Horácios (1784 a 1785). A Odalisca é de 1814.'},
-  {q:'Que escavações do século XVIII ajudaram a despertar o Neoclassicismo?', opcoes:['As de Herculano e Pompeia','As de Tróia e Micenas','As de Lascaux e Altamira','As de Göbekli Tepe'], certa:0, explica:'**Herculano** (1738) e **Pompeia** (1748) revelaram o cotidiano romano e renovaram o gosto pela Antiguidade.'}
+  {q:'Que escavações do século XVIII ajudaram a despertar o Neoclassicismo?', opcoes:['As de Herculano e Pompeia','As de Troia e Micenas','As de Lascaux e Altamira','As de Göbekli Tepe'], certa:0, explica:'**Herculano** (1738) e **Pompeia** (1748) revelaram o cotidiano romano e renovaram o gosto pela Antiguidade.'}
 ]
 };

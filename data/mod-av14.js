@@ -180,7 +180,7 @@ glossario: [
   {termo:'Vitral', def:'Imagem feita de pedaços de vidro colorido unidos por tiras de chumbo.'}
 ],
 
-desafioIntro: 'Oito perguntas, três delas com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha da Rosácea**.',
+desafioIntro: 'Oito perguntas, quatro delas com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha da Rosácea**.',
 desafio: [
   {obra:'chartres', q:'Esta é a fachada oeste da catedral de Chartres. Por que as duas torres são tão diferentes?', opcoes:['Uma delas é uma réplica moderna','Uma foi pintada e a outra não','Foram feitas em épocas diferentes: a lisa no século XII e a rendada no início do século XVI','A diferença é só um efeito da foto'], certa:2, explica:'A torre sul, lisa, é do século XII. A flecha rendada da torre norte é do início do século XVI.'},
   {obra:'chartres', q:'Na base desta fachada fica o Portal Real, que sobreviveu ao incêndio de 1194. Que tipo de escultura o caracteriza?', opcoes:['Estátuas-coluna alongadas e presas às colunas','Estátuas equestres de bronze','Relevos de batalhas romanas','Gárgulas em forma de leão'], certa:0, explica:'O Portal Real tem **estátuas-coluna**: figuras longas e retas que seguem a forma das colunas.'},

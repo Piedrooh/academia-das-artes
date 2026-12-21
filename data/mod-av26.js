@@ -62,7 +62,7 @@ aulas: [
     {t:'p', x:'O belga **René Magritte** pintou um cachimbo perfeito e escreveu embaixo, em francês, "Ceci n\'est pas une pipe" (Isto não é um cachimbo). A obra se chama **A Traição das Imagens** (1929): de fato, é só a pintura de um cachimbo. Magritte usa imagens claras e banais para nos fazer duvidar do que vemos.'},
     {t:'obs', x:'Os surrealistas também jogavam o **cadáver esquisito**: cada pessoa desenhava ou escrevia uma parte, dobrava o papel e passava adiante, sem ver o que o outro tinha feito.'}
   ],
-  pergunta: {q:'Qual destas obras representa o caminho do "sonho pintado com precisão", e não o do automatismo?', opcoes:['As frottages de Max Ernst','A Persistência da Memória, de Dalí','O Carnaval de Arlequim, de Miró','Os desenhos feitos de olhos fechados no jogo do cadáver esquisito'], certa:1, dica:'Procure a obra com objetos reconhecíveis pintados de forma muito realista.', explica:'Dalí pinta relógios moles com **precisão quase fotográfica**: é o sonho tornado visível. Miró e Ernst seguem mais o automatismo e o acaso.'}
+  pergunta: {q:'Qual destas obras representa o caminho do "sonho pintado com precisão", e não o do automatismo?', opcoes:['As frottages de Max Ernst','A Persistência da Memória, de Dalí','O Carnaval de Arlequim, de Miró','Os desenhos feitos às cegas no jogo do cadáver esquisito'], certa:1, dica:'Procure a obra com objetos reconhecíveis pintados de forma muito realista.', explica:'Dalí pinta relógios moles com **precisão quase fotográfica**: é o sonho tornado visível. Miró e Ernst seguem mais o automatismo e o acaso.'}
 },
 {
   titulo: 'Bauhaus: arte, design e arquitetura',
@@ -85,7 +85,7 @@ aulas: [
   blocos: [
     {t:'p', x:'Depois da **Revolução Mexicana** (1910 a 1920), a partir de 1921, o ministro da Educação José Vasconcelos encomendou pinturas para as paredes de escolas, ministérios e palácios. Nascia o **muralismo**, uma arte pública, gigantesca e política.'},
     {t:'h', x:'Os três grandes'},
-    {t:'p', x:'**Diego Rivera** (1886 a 1957) cobriu o Palácio Nacional, na Cidade do México, com a história do país, dos povos indígenas à revolução, em cenas cheias de gente. **José Clemente Orozco** pintou figuras dramáticas e trágicas, como o Homem de Fogo, na cúpula do Hospício Cabañas, em Guadalajara. **David Alfaro Siqueiros** testou tintas industriais e pistolas de pintura. Em 1933, um mural de Rivera em Nova York foi destruído porque ele se recusou a apagar o rosto de Lênin.'},
+    {t:'p', x:'**Diego Rivera** (1886 a 1957) cobriu o Palácio Nacional, na Cidade do México, com a história do país, dos povos indígenas à revolução, em cenas cheias de gente. **José Clemente Orozco** pintou figuras dramáticas e trágicas, como o Homem de Fogo, na cúpula do Hospício Cabañas, em Guadalajara. **David Alfaro Siqueiros** testou tintas industriais e pistolas de pintura. Em Nova York, um mural de Rivera foi coberto em 1933 e destruído em 1934 porque ele se recusou a apagar o rosto de Lênin.'},
     {t:'h', x:'Frida Kahlo'},
     {t:'img', obra:'frida'},
     {t:'p', x:'**Frida Kahlo** (1907 a 1954) sofreu aos 18 anos um grave acidente de ônibus e passou a vida com dores e cirurgias. Casou-se com Rivera em 1929. Boa parte de sua obra são **autorretratos**, com roupas tradicionais mexicanas, flores no cabelo, macacos, corações e raízes.'},
@@ -108,7 +108,7 @@ aulas: [
       'No chão, um soldado caído segura uma espada quebrada e uma pequena flor.',
       'No alto, uma lâmpada em forma de olho e uma mulher que entra pela janela com um lampião.'
     ]},
-    {t:'p', x:'As formas cubistas, partidas e angulosas, aumentam a sensação de caos. Picasso nunca explicou o touro e o cavalo. Picasso pediu que a tela só fosse para a Espanha quando o país voltasse a ser uma democracia; ela chegou em 1981 e hoje está no Museu Reina Sofía, em Madri.'},
+    {t:'p', x:'As formas cubistas, partidas e angulosas, aumentam a sensação de caos. Picasso nunca explicou o touro e o cavalo. Ele pediu que a tela só fosse para a Espanha quando o país voltasse a ser uma democracia; ela chegou em 1981 e hoje está no Museu Reina Sofía, em Madri.'},
     {t:'h', x:'Outras respostas à guerra'},
     {t:'p', x:'Também em 1937, os nazistas abriram em Munique a exposição **"Arte degenerada"**, para ridicularizar obras de Kandinsky, Klee, Kirchner e outros. Antes, Otto Dix e George Grosz já tinham mostrado os horrores das trincheiras da Primeira Guerra.'},
     {t:'cur', x:'Conta-se que um oficial alemão perguntou a Picasso, diante de Guernica: "Foi você que fez isto?". E ele teria respondido: "Não, foram vocês." Pode ser lenda.'}

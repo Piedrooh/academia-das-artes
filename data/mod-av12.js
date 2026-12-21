@@ -29,7 +29,7 @@ aulas: [
     {t:'p', x:'Um dos grandes protetores da nova fé foi o **príncipe Shotoku** (574 a 622). Segundo a tradição, ele fundou o templo **Horyu-ji**, perto de Nara, no início do século VII.'},
     {t:'img', obra:'horyuji'},
     {t:'h', x:'Salão dourado e pagode'},
-    {t:'p', x:'No pátio central do Horyu-ji ficam lado a lado o **Kondo**, o salão dourado onde estão as estátuas principais, e o **pagode** de cinco andares. O primeiro templo pegou fogo em 670, segundo as crônicas antigas, e foi reconstruído no fim do século VII. Mesmo assim, estão entre as construções de madeira mais antigas do mundo.'},
+    {t:'p', x:'No pátio central do Horyu-ji ficam lado a lado o **Kondo**, o salão dourado onde estão as estátuas principais, e o **pagode** de cinco andares. O primeiro templo pegou fogo em 670, segundo as crônicas antigas, e foi reconstruído no fim do século VII. Mesmo assim, o Kondo e o pagode estão entre as construções de madeira mais antigas do mundo.'},
     {t:'p', x:'O **pagode** vem da estupa indiana, o monte que guardava relíquias de Buda. Na China e no Japão ele virou uma torre de telhados sobrepostos, com um grande pilar central de madeira. É um relicário vertical, feito para ser visto de fora.'},
     {t:'cur', x:'Os telhados largos e curvos do pagode não são só decoração: os beirais longos protegem a madeira da chuva, e a estrutura flexível ajuda o prédio a resistir a terremotos há mais de 1.300 anos.'}
   ],
@@ -48,7 +48,7 @@ aulas: [
     {t:'p', x:'No mesmo período, a nobreza investiu no budismo da Terra Pura, que prometia renascer no paraíso do Buda Amida. O exemplo mais famoso é o **Salão da Fênix** do Byodo-in, em Uji, terminado em 1053, construído como uma imagem desse paraíso refletida num lago.'},
     {t:'obs', x:'Nos rolos do Genji, as linhas do piso e das paredes correm em diagonal e cortam a cena. Muitas vezes elas separam personagens que estão perto, mas não conseguem se falar.'}
   ],
-  pergunta: {q:'Nas pinturas do Genji, por que as casas aparecem sem telhado?', opcoes:['Porque as casas da corte não tinham telhado','Porque o rolo foi danificado nessas partes','Porque era uma convenção para mostrar o interior visto de cima','Porque o pintor não sabia desenhar telhados'], certa:3, dica:'É um recurso com nome próprio.', explica:'O **fukinuki yatai** ("telhado soprado") tira o telhado para que o leitor veja a cena interna de cima.'}
+  pergunta: {q:'Nas pinturas do Genji, por que as casas aparecem sem telhado?', opcoes:['Porque as casas da corte não tinham telhado','Porque o rolo foi danificado nessas partes','Porque era uma convenção para mostrar o interior visto de cima','Porque o pintor não sabia desenhar telhados'], certa:2, dica:'É um recurso com nome próprio.', explica:'O **fukinuki yatai** ("telhado soprado") tira o telhado para que o leitor veja a cena interna de cima.'}
 },
 {
   titulo: 'Zen: pintura a tinta e jardins',
@@ -62,7 +62,7 @@ aulas: [
     {t:'h', x:'O jardim seco de Ryoan-ji'},
     {t:'img', obra:'ryoanji'},
     {t:'p', x:'O **karesansui**, ou jardim seco, representa a natureza sem água nem plantas grandes: o cascalho rastelado faz o papel do mar ou do rio, e as pedras viram ilhas ou montanhas. No templo **Ryoan-ji**, em Kyoto, quinze pedras em cinco grupos repousam num retângulo de cascalho branco de cerca de 25 por 10 metros. Data e autor são incertos, talvez fim do século XV.'},
-    {t:'p', x:'Desse mundo também vem a cerimônia do chá e a ideia de **wabi-sabi**: a beleza do simples, do imperfeito e do que envelhece, como uma tigela irregular ou um muro manchado pelo tempo.'},
+    {t:'p', x:'Desse mundo também vêm a cerimônia do chá e a ideia de **wabi-sabi**: a beleza do simples, do imperfeito e do que envelhece, como uma tigela irregular ou um muro manchado pelo tempo.'},
     {t:'cur', x:'Diz-se que, de qualquer ponto da varanda de Ryoan-ji, pelo menos uma das quinze pedras fica escondida atrás das outras. O jardim nunca se mostra inteiro de uma vez.'}
   ],
   pergunta: {q:'Num jardim seco como o de Ryoan-ji, o que costuma representar o cascalho rastelado?', opcoes:['Um caminho para os visitantes','A areia de um deserto','Um campo de arroz','A água, como um mar ou um rio'], certa:3, dica:'O nome karesansui fala em "paisagem seca": falta justamente um elemento.', explica:'No **karesansui**, o cascalho rastelado em linhas e círculos sugere a **água**, e as pedras viram ilhas ou montanhas.'}

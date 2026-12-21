@@ -164,7 +164,7 @@ glossario: [
   {termo:'Cor complementar', def:'Cor que fica do lado oposto no círculo cromático, como azul e laranja; lado a lado, as duas se reforçam.'},
   {termo:'En dehors', def:'No balé, a rotação das pernas para fora, a partir do quadril; aparece nos pés das bailarinas de Degas.'},
   {termo:'Exposições impressionistas', def:'As oito mostras independentes organizadas pelo grupo entre 1874 e 1886, fora do Salão oficial.'},
-  {termo:'Impressionismo', def:'Movimento surgido na França por volta de 1860 a 1890, voltado para a luz, o ar livre e a vida moderna, com pincelada solta.'},
+  {termo:'Impressionismo', def:'Movimento surgido na França e ativo de cerca de 1860 a 1890, voltado para a luz, o ar livre e a vida moderna, com pincelada solta.'},
   {termo:'Japonismo', def:'Influência da arte japonesa, sobretudo das gravuras ukiyo-e, na arte europeia da segunda metade do século XIX.'},
   {termo:'Mistura óptica', def:'Efeito de cores puras colocadas lado a lado que se combinam no olho de quem vê a distância.'},
   {termo:'Pastel', def:'Bastão de pigmento em pó prensado, usado a seco; técnica preferida de Degas para as bailarinas.'},
@@ -179,7 +179,7 @@ glossario: [
   {termo:'Ukiyo-e', def:'Gravura japonesa em madeira, colorida, com cenas do cotidiano e paisagens; Hokusai e Hiroshige são os nomes mais conhecidos.'}
 ],
 
-desafioIntro: 'Oito perguntas, três delas com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha do Nenúfar**.',
+desafioIntro: 'Oito perguntas, quatro delas com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha do Nenúfar**.',
 desafio: [
   {obra:'caillebotte', q:'Esta tela de Caillebotte, de 1877, mostra um cruzamento de Paris. Que transformação da cidade ela registra?', opcoes:['As novas avenidas largas e os prédios uniformes da reforma de Haussmann','As ruínas de uma guerra recente','A construção da Torre Eiffel','As ruelas medievais do centro antigo'], certa:0, explica:'São os **bulevares** de Haussmann: ruas largas e prédios iguais, cenário da vida moderna.'},
   {obra:'saintlazare', q:'Que tema moderno Monet escolheu nesta tela de 1877?', opcoes:['Uma catedral gótica','Uma batalha naval','Um piquenique no campo','Uma estação de trem, com vapor, ferro e vidro'], certa:3, explica:'É a **estação Saint-Lazare**. O vapor permitia pintar luz e atmosfera num símbolo da indústria.'},

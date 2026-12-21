@@ -63,7 +63,7 @@ aulas: [
     {t:'img', obra:'alonso'},
     {t:'p', x:'Por volta dos 19 anos, ela começou a ter descolamento de retina. Passou por cirurgias e por longos meses de repouso, e continuou dançando com a visão muito reduzida pelo resto da vida.'},
     {t:'h', x:'Uma escola nascida em família'},
-    {t:'p', x:'Em 1948, Alicia, seu marido **Fernando Alonso** e o irmão dele, **Alberto Alonso**, fundaram em Havana o Ballet Alicia Alonso. Depois da revolução de 1959, a companhia recebeu apoio do Estado e se tornou o **Ballet Nacional de Cuba**. Fernando foi o grande organizador do ensino.'},
+    {t:'p', x:'Em 1948, Alicia, seu marido **Fernando Alonso** e o irmão dele, **Alberto Alonso**, fundaram em Havana o Ballet Alicia Alonso. Depois da Revolução de 1959, a companhia recebeu apoio do Estado e se tornou o **Ballet Nacional de Cuba**. Fernando foi o grande organizador do ensino.'},
     {t:'p', x:'A **escola cubana** misturou o que os três tinham aprendido: a escola russa, a italiana, a inglesa, a francesa e a americana, adaptadas ao corpo e ao temperamento cubanos. O resultado é conhecido por **giros múltiplos**, equilíbrios longos, homens com saltos potentes, parceria segura e muito calor na interpretação.'},
     {t:'p', x:'Desde 1960, Havana tem um festival internacional de balé. Bailarinos formados ali, como Carlos Acosta, brilharam em grandes companhias.'},
     {t:'cur', x:'Alonso dirigiu o Ballet Nacional de Cuba até morrer, aos 98 anos.'},
@@ -79,12 +79,12 @@ aulas: [
     {t:'img', obra:'bolshoi'},
     {t:'p', x:'O Kirov ficou conhecido pela pureza clássica, guardião da herança de Petipa. O Bolshoi, por um estilo grandioso e dramático, com saltos enormes.'},
     {t:'h', x:'O drambalet'},
-    {t:'p', x:'Entre os anos 1930 e 1950, o governo cobrava obras de **realismo socialista**. Surgiu o **drambalet**, o balé dramático, com história clara e atuação realista. O mais famoso é **Romeu e Julieta** de Leonid Lavrovsky, estreado no Kirov em 1940, com música de Prokofiev e Galina Ulanova como Julieta.'},
+    {t:'p', x:'Entre os anos 1930 e 1950, o governo cobrava obras de **realismo socialista**. Surgiu o **drambalet**, o balé dramático, com história clara e atuação realista. O mais famoso é **Romeu e Julieta**, de Leonid Lavrovsky, estreado no Kirov em 1940, com música de Prokofiev e Galina Ulanova como Julieta.'},
     {t:'video', titulo:'Romeu e Julieta, Lavrovsky (1940)', x:'Ulanova atua cada gesto; repare como a dança nasce da cena.', busca:'Ulanova Romeo and Juliet Lavrovsky 1954 film'},
     {t:'h', x:'Grigorovich e Plissetskaya'},
     {t:'p', x:'Yuri Grigorovich dirigiu o Bolshoi de 1964 a 1995. Seu **Spartacus** (1968), com música de Khachaturian, celebra o escravo rebelde com saltos heroicos.'},
     {t:'img', obra:'plisetskaya'},
-    {t:'p', x:'**Maia Plissetskaya** (1925 a 2015), estrela do Bolshoi, tinha saltos imensos e braços famosos. Em 1967 dançou **Carmen Suite**, criada para ela pelo cubano Alberto Alonso, com a música de Bizet arranjada por seu marido, Rodion Shchedrin.'},
+    {t:'p', x:'**Maia Plissetskaya** (1925 a 2015), estrela do Bolshoi, tinha saltos imensos e braços famosos. Em 1967 dançou **Carmen Suite**, criada para ela pelo cubano Alberto Alonso, com a música de Bizet arranjada pelo marido dela, Rodion Shchedrin.'},
     {t:'video', titulo:'Spartacus e Carmen Suite', x:'Compare o heroísmo de Spartacus com a sensualidade de Plissetskaya em Carmen.', busca:'Bolshoi Spartacus Vasiliev Plisetskaya Carmen Suite'}
   ],
   pergunta: {q:'O que era o drambalet soviético?', opcoes:['Um balé sem enredo, só com passos','Uma aula de improvisação','Um balé com história clara e atuação realista','Um balé feito só para crianças'], certa:2, dica:'Drama e realismo.', explica:'O **drambalet** contava histórias com atuação realista, dentro do **realismo socialista** cobrado pelo governo.'}

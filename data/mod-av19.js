@@ -18,7 +18,7 @@ aulas: [
     {t:'p', x:'Caravaggio levou o **claro-escuro** ao extremo. O fundo fica quase preto e só algumas partes recebem uma luz forte, como num palco com um único refletor. Esse estilo se chama **tenebrismo** (de "trevas"). Seus seguidores ficaram conhecidos como **caravaggistas**.'},
     {t:'cur', x:'A mão de Cristo na Vocação lembra a mão de Adão no teto da Capela Sistina, de Michelangelo. Muitos estudiosos veem aí uma citação: Cristo, o "novo Adão", chama Mateus para uma nova vida.'}
   ],
-  pergunta: {q:'O que caracteriza o tenebrismo?', opcoes:['Cores claras e luz uniforme em toda a cena','Contornos fortes e nenhuma sombra','Fundo quase escuro e luz forte em poucas partes da cena','Pinceladas soltas ao ar livre'], certa:2, dica:'O nome vem de "trevas".', explica:'No **tenebrismo**, a escuridão domina e a luz recorta só o essencial, como um refletor de teatro.'}
+  pergunta: {q:'O que caracteriza o tenebrismo?', opcoes:['Cores claras e luz uniforme em toda a cena','Contornos fortes e nenhuma sombra','Fundo quase preto e luz forte em poucas partes da cena','Pinceladas soltas ao ar livre'], certa:2, dica:'O nome vem de "trevas".', explica:'No **tenebrismo**, a escuridão domina e a luz recorta só o essencial, como um refletor de teatro.'}
 },
 {
   titulo: 'Artemisia Gentileschi',

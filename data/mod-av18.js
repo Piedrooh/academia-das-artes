@@ -8,7 +8,7 @@ aulas: [
   titulo: 'Leonardo da Vinci',
   resumo: 'O pintor que estudava tudo e transformou a observação da natureza em pintura.',
   blocos: [
-    {t:'p', x:'Leonardo nasceu em 1452, perto da cidade de Vinci, na Toscana, e se formou na oficina de Verrocchio, em Florença. Foi pintor, engenheiro, estudioso de anatomia, de botânica, do voo dos pássaros e do movimento da água. Deixou milhares de páginas de cadernos, mas terminou poucas pinturas. Morreu em 1519 na França, a convite do rei Francisco I.'},
+    {t:'p', x:'Leonardo nasceu em 1452, perto da cidade de Vinci, na Toscana, e se formou na oficina de Verrocchio, em Florença. Foi pintor, engenheiro, estudioso de anatomia, de botânica, do voo dos pássaros e do movimento da água. Deixou milhares de páginas de cadernos, mas terminou poucas pinturas. Morreu em 1519 na França, para onde tinha ido a convite do rei Francisco I.'},
     {t:'h', x:'A Última Ceia'},
     {t:'img', obra:'ceia'},
     {t:'p', x:'Em Milão, a serviço do duque Ludovico Sforza, Leonardo pintou a **Última Ceia** na parede do refeitório do convento de Santa Maria delle Grazie, entre 1495 e 1498. Ele escolheu o instante logo depois de Cristo dizer que um dos apóstolos o trairia. Os doze reagem em quatro grupos de três, com gestos de espanto, dúvida e protesto. Todas as linhas da arquitetura levam ao **ponto de fuga**, na cabeça de Cristo.'},
@@ -59,7 +59,7 @@ aulas: [
     {t:'img', obra:'tempestade'},
     {t:'p', x:'**Giorgione** morreu jovem, em 1510, provavelmente de peste, e deixou poucas obras de atribuição segura. Na **Tempestade**, a paisagem com o céu carregado e o raio não é mero fundo: é quase a protagonista. O tema continua um mistério, e há muitas hipóteses diferentes.'},
     {t:'img', obra:'urbino'},
-    {t:'p', x:'**Ticiano** viveu muito, até 1576, e pintou para papas, reis e para o imperador Carlos V. Na **Vênus de Urbino** (1538), a deusa é uma mulher num quarto veneziano, de olhar direto, sobre lençóis brancos que mostram toda a sua habilidade com a cor.'},
+    {t:'p', x:'**Ticiano** viveu muito, até 1576, e pintou para papas, reis e para o imperador Carlos V. Na **Vênus de Urbino** (1538), a deusa é uma mulher num quarto veneziano, de olhar direto, sobre lençóis brancos que mostram toda a habilidade do pintor com a cor.'},
     {t:'video', titulo:'A cor de Ticiano', x:'Procure um vídeo que mostre de perto as camadas de tinta e os brancos da Vênus de Urbino.', busca:'Titian Venus of Urbino explained'}
   ],
   pergunta: {q:'O que caracteriza o colorito veneziano, em oposição ao disegno florentino?', opcoes:['O uso exclusivo do afresco','A construção da forma pela cor, aplicada direto na tela','O desenho a lápis sem nenhuma cor','A escultura em mármore'], certa:1, dica:'Florença valorizava a linha. E Veneza?', explica:'No **colorito**, a forma nasce da cor e da luz. No **disegno**, nasce do desenho planejado.'}
@@ -77,7 +77,7 @@ aulas: [
       '**Espaço instável:** perspectiva confusa, figuras espremidas ou flutuando.',
       '**Cores frias ou ácidas:** rosas, verdes e azuis pouco naturais.'
     ]},
-    {t:'p', x:'Os principais nomes são **Pontormo** e **Rosso Fiorentino**, em Florença; **Bronzino**, com retratos frios e elegantes; e **Parmigianino**, que fez seu autorretrato num espelho convexo e pintou a famosa **Madona do pescoço longo**. Na escultura, o **Rapto das Sabinas**, de Giambologna, foi feito para ser visto girando em volta dele.'},
+    {t:'p', x:'Os principais nomes são **Pontormo** e **Rosso Fiorentino**, em Florença; **Bronzino**, com retratos frios e elegantes; e **Parmigianino**, que fez seu autorretrato num espelho convexo e pintou a famosa **Madona do pescoço longo**. Na escultura, o **Rapto das Sabinas**, de Giambologna, foi feito para ser visto de todos os lados, por quem anda em volta dele.'},
     {t:'obs', x:'Para uma bailarina, a figura serpentinata é familiar: é a ideia de *épaulement*, com quadris, ombros e cabeça voltados para direções diferentes, criando uma espiral no corpo.'}
   ],
   pergunta: {q:'Qual destas características é típica do Maneirismo?', opcoes:['Composição em pirâmide calma e estável','Figuras pequenas e rígidas, sem volume','Proporções alongadas e poses torcidas','Cenas do cotidiano camponês'], certa:2, dica:'Lembre do pescoço da Madona de Parmigianino.', explica:'O Maneirismo **estica e torce** as figuras, buscando elegância e estranhamento no lugar do equilíbrio clássico.'}

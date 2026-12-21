@@ -92,7 +92,7 @@ aulas: [
   blocos: [
     {t:'p', x:'A partir de 1885, bailarinas italianas formadas em Milão começaram a se apresentar em São Petersburgo: Virginia Zucchi, Carlotta Brianza, Antonietta Dell\'Era e, sobretudo, **Pierina Legnani**. Elas tinham uma técnica de força: giros múltiplos, equilíbrios longos e ataques precisos, ajudados por sapatilhas italianas mais firmes na ponta.'},
     {t:'h', x:'Os 32 fouettés'},
-    {t:'p', x:'Segundo relatos, Legnani já tinha mostrado a proeza em Londres e, em 1893, surpreendeu o público russo no balé Cinderela: **32 fouettés** seguidos, girando sobre uma só perna enquanto a outra chicoteia para o lado. Petipa colocou a sequência na coda do Cisne Negro, e ela passou a ser chamada de **prima ballerina assoluta**.'},
+    {t:'p', x:'Segundo relatos, Legnani já tinha mostrado a proeza em Londres e, em 1893, surpreendeu o público russo no balé Cinderela: **32 fouettés** seguidos, girando sobre uma só perna enquanto a outra chicoteia para o lado. Petipa colocou a sequência na coda do Cisne Negro, e Legnani passou a ser chamada de **prima ballerina assoluta**.'},
     {t:'img', obra:'raymonda'},
     {t:'p', x:'Em 1898, Petipa criou para ela **Raymonda**, com música de **Alexander Glazunov**. A história de cavaleiros é fraca, mas a dança é magnífica. O último ato tem um grand pas de sabor húngaro, e a variação de Raymonda, ao piano, começa com um gesto famoso: a bailarina bate as mãos.'},
     {t:'h', x:'Enrico Cecchetti'},

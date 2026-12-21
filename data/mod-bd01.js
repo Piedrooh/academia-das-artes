@@ -38,7 +38,7 @@ aulas: [
       '**Dança de templo:** nas grandes festas, como a de Opet, em Tebas, procissões com música e dança acompanhavam as estátuas dos deuses.'
     ]},
     {t:'h', x:'Mesopotâmia'},
-    {t:'p', x:'Na Mesopotâmia, terra entre os rios Tigre e Eufrates, temos menos imagens de dança, mas sabemos de músicos e cantores ligados aos templos, e de liras magníficas, como as encontradas nos túmulos reais de Ur, de cerca de 2.500 a.C. Onde havia música ritual, quase certamente havia movimento.'},
+    {t:'p', x:'Na Mesopotâmia, terra entre os rios Tigre e Eufrates, temos menos imagens de dança, mas sabemos de músicos e cantores ligados aos templos, e de liras magníficas, como as encontradas nos túmulos reais de Ur, de cerca de 2500 a.C. Onde havia música ritual, quase certamente havia movimento.'},
     {t:'cur', x:'No Egito, dançarinos e músicos podiam ser profissionais contratados, ligados a templos ou a casas ricas. A dança já era também um ofício.'}
   ],
   pergunta: {q:'Por que os túmulos egípcios mostram tantas cenas de festa e dança?', opcoes:['Porque eram salões de festa','Para que o morto continuasse a desfrutar da vida na eternidade','Porque os egípcios não acreditavam em vida após a morte','Para ensinar os passos aos vivos'], certa:1, dica:'Pense na crença egípcia sobre o além.', explica:'As imagens garantiam ao morto, na eternidade, os prazeres da vida: comida, música, dança.'}
@@ -170,7 +170,7 @@ glossario: [
   {termo:'Terpsícore', def:'Na mitologia grega, a musa da dança.'}
 ],
 
-desafioIntro: 'Oito perguntas, duas com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha do Ritual**.',
+desafioIntro: 'Oito perguntas, quatro com imagens que não apareceram nas aulas. Só vale a primeira resposta. Acerte 6 para ganhar a **Medalha do Ritual**.',
 desafio: [
   {obra:'danca_rupestre', q:'Esta pintura vem de Tassili n\'Ajjer, no Saara argelino. Por que os pesquisadores dizem que ela "parece" uma dança, e não que é com certeza?', opcoes:['Porque a pintura é falsa','Porque sem escrita só podemos interpretar a imagem; filas e braços dobrados sugerem dança','Porque é uma cena de guerra','Porque foi feita por um pintor moderno'], certa:1, explica:'Sem registros escritos, a leitura é uma **interpretação**. A fila de figuras com braços dobrados lembra uma dança em grupo.'},
   {obra:'danca_rupestre', q:'Como o Saara podia ter pessoas, animais e pinturas há milhares de anos?', opcoes:['Sempre foi um deserto cheio de gente','Era muito mais úmido e verde, com rios, lagos e pastagens','As pinturas foram levadas para lá','As pessoas viviam em cidades subterrâneas'], certa:1, explica:'Há milhares de anos, o Saara passou por uma fase **úmida e verde**. As pinturas mostram gado, girafas e pessoas.'},

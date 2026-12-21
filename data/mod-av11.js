@@ -87,7 +87,7 @@ aulas: [
   titulo: 'A Tapeçaria de Bayeux',
   resumo: 'Setenta metros de bordado contam a conquista da Inglaterra pelos normandos.',
   blocos: [
-    {t:'p', x:'Em 1066, Guilherme, duque da Normandia, atravessou o Canal da Mancha e venceu o rei inglês Haroldo na **Batalha de Hastings**. Pouco depois, provavelmente na década de 1070, foi feita uma longa faixa de tecido contando essa história, do juramento de Haroldo até a batalha.'},
+    {t:'p', x:'Em 1066, Guilherme, duque da Normandia, atravessou o Canal da Mancha e venceu o rei inglês Haroldo na **Batalha de Hastings**. Pouco depois, provavelmente na década de 1070, foi feita uma longa faixa de tecido contando essa história, da viagem de Haroldo à Normandia até a batalha.'},
     {t:'p', x:'Apesar do nome, não é uma tapeçaria, que seria tecida no tear: é um **bordado** de lã sobre linho, com cerca de 70 metros de comprimento e 50 centímetros de altura. A encomenda costuma ser atribuída ao bispo Odo, meio-irmão de Guilherme, e muitos estudiosos acham que foi bordada na Inglaterra.'},
     {t:'h', x:'Uma história em quadrinhos medieval'},
     {t:'img', obra:'bayeux'},

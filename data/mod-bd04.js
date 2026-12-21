@@ -8,7 +8,7 @@ aulas: [
   titulo: 'Camargo e Sallé: duas maneiras de dançar',
   resumo: 'Duas estrelas da Ópera de Paris: uma brilhava nos saltos, a outra na expressão.',
   blocos: [
-    {t:'p', x:'No início do século XVIII, a dança de palco ainda partia da **belle danse**, a dança nobre da corte de Luís XIV, que você viu no módulo anterior. O passo mais típico dessa elegância era o **minueto**: pequeno, contido, cheio de cortesias. Na Ópera de Paris, porém, as bailarinas profissionais começam a mostrar que podiam fazer muito mais.'},
+    {t:'p', x:'No início do século XVIII, a dança de palco ainda partia da **belle danse**, a dança nobre da corte de Luís XIV, que você viu no módulo anterior. A dança mais típica dessa elegância era o **minueto**: pequena, contida, cheia de cortesias. Na Ópera de Paris, porém, as bailarinas profissionais começaram a mostrar que podiam fazer muito mais.'},
     {t:'p', x:'Duas delas, ambas alunas de Françoise Prévost, viraram as grandes rivais da década de 1730: **Marie Camargo** (1710 a 1770) e **Marie Sallé** (1707 a 1756). O filósofo Voltaire escreveu versos comparando as duas: uma saltava como uma ninfa, a outra encantava como as Graças.'},
     {t:'h', x:'Camargo, a virtuose'},
     {t:'p', x:'Camargo estreou na Ópera em 1726 e ficou famosa pela rapidez dos pés e pelos saltos. Costuma-se dizer que ela **encurtou a saia** até um pouco acima do tornozelo para que o público visse o trabalho dos pés, e que foi das primeiras mulheres a executar o **entrechat quatre** e a **cabriole**, passos que até então eram vistos como coisa de homem.'},
@@ -89,7 +89,7 @@ aulas: [
     {t:'p', x:'Lise ama Colas, um jovem camponês, mas sua mãe, a viúva Simone, quer casá-la com Alain, o filho meio desajeitado de um fazendeiro rico. A mãe vigia, tranca a filha em casa, e os namorados sempre dão um jeito de se encontrar. No fim, o amor vence e todos dançam.'},
     {t:'p', x:'A novidade era enorme: no lugar de deuses, heróis e rainhas, o palco mostrava **gente comum**, numa fazenda, com colheita, palha e brigas de família. Era o balé de ação aplicado à comédia.'},
     {t:'img', obra:'fille'},
-    {t:'p', x:'Diz a tradição que Dauberval teve a ideia ao ver numa loja uma estampa desta cena, a partir de "A Repreensão", de Pierre-Antoine Baudouin: uma mãe brava com a filha num celeiro, com o namorado escondido ao fundo. É uma história bonita, contada há muito tempo, mas difícil de comprovar.'},
+    {t:'p', x:'Diz a tradição que Dauberval teve a ideia ao ver numa loja uma estampa desta cena, gravada a partir de "A Repreensão", de Pierre-Antoine Baudouin: uma mãe brava com a filha num celeiro, com o namorado escondido ao fundo. É uma história bonita, contada há muito tempo, mas difícil de comprovar.'},
     {t:'h', x:'A versão de Ashton'},
     {t:'p', x:'A coreografia original se perdeu, mas a história nunca saiu dos palcos. A versão mais dançada hoje é a de **Frederick Ashton** para o Royal Ballet, de 1960, com a música de Hérold arranjada por John Lanchbery. Ela tem a dança das fitas, o mastro enfeitado e a famosa **dança dos tamancos** da viúva Simone, papel feito por um homem, **en travesti**.'},
     {t:'cur', x:'Por isso La Fille mal gardée costuma ser chamado de o balé mais antigo ainda em repertório: não pela coreografia, que mudou, mas pela história e pelo título, dançados desde 1789.'},
@@ -116,7 +116,7 @@ obras: {
     texto:['Baudouin pintava cenas galantes e um pouco maliciosas, muito populares e reproduzidas em gravuras vendidas em lojas. Esta mostra uma mãe que descobre o namoro da filha num celeiro.','Diz a tradição que uma estampa como esta inspirou Dauberval a criar La Fille mal gardée. A cena tem todos os ingredientes do balé: a mãe vigilante, a filha, o namorado escondido e o ambiente rural.'],
     observar:['A mãe com o gesto de bronca.','A filha de cabeça baixa.','O rapaz escondido na palha.']},
   salle2: {desafio:true, titulo:'Marie Sallé num jardim', autor:'Nicolas Lancret', data:'c. 1730', tecnica:'Óleo sobre tela', local:'Coleção de museu', img:'salle2.webp', alt:'Pintura rococó de uma bailarina dançando num jardim, de vestido de cena bordado', credito:'Wikimedia Commons, domínio público.'},
-  minueto: {desafio:true, titulo:'Casal dançando o minueto', autor:'Pierre Rameau', data:'1725', tecnica:'Gravura', local:'Le Maître à danser, Paris', img:'minueto.webp', alt:'Gravura de um homem e uma mulher em trajes de corte, de mãos dadas, dançando um minueto', credito:'Wikimedia Commons, domínio público.'}
+  minueto: {desafio:true, titulo:'Casal dançando o minueto', autor:'Pierre Rameau', data:'1725', tecnica:'Gravura', local:'Le Maître à danser, Paris', img:'minueto.webp', alt:'Gravura de um homem e uma mulher em trajes de corte, com os braços estendidos um para o outro, dançando um minueto', credito:'Wikimedia Commons, domínio público.'}
 },
 ordemObras: ['salle','noverre','gluck','boquet','fille'],
 
@@ -131,7 +131,7 @@ leitura: [
    ]},
   {obra:'salle', titulo:'Marie Sallé por La Tour', intro:'Uma grande bailarina retratada fora do palco.',
    passos:[
-    {q:'Passo 1, o que se vê. Como Sallé está representada?', opcoes:['Dançando em cena, com máscara','Sentada, de touca e vestido rosa','De pé, com uma túnica grega','Num jardim, cercada de músicos'], certa:2, dica:'Repare na postura e na roupa.', explica:'Ela aparece **sentada**, de touca e vestido rosa, como numa visita social.'},
+    {q:'Passo 1, o que se vê. Como Sallé está representada?', opcoes:['Dançando em cena, com máscara','Sentada, de touca e vestido rosa','De pé, com uma túnica grega','Num jardim, cercada de músicos'], certa:1, dica:'Repare na postura e na roupa.', explica:'Ela aparece **sentada**, de touca e vestido rosa, como numa visita social.'},
     {q:'Passo 2, como foi feito. Qual é a técnica do retrato?', opcoes:['Afresco','Xilogravura','Escultura em mármore','Pastel'], certa:3, dica:'Bastões de pigmento em pó, com efeito aveludado.', explica:'É um **pastel**, técnica em que La Tour foi mestre.'},
     {q:'Passo 3, o que significa. O que o retrato diz sobre a posição de Sallé?', opcoes:['Que ela era uma artista célebre, digna de um grande retratista','Que ela tinha abandonado a dança','Que ela era uma criada','Que ela era rainha'], certa:0, dica:'La Tour retratava gente importante.', explica:'Posar para La Tour era sinal de **prestígio**. Sallé era uma estrela.'},
     {q:'Passo 4, contexto. Pelo que Sallé ficou famosa na dança?', opcoes:['Pelos saltos mais altos da Ópera','Por inventar a sapatilha de ponta','Pela expressão dramática e pela túnica leve em Pigmalião','Por dirigir a Ópera de Paris'], certa:2, dica:'Lembre de Londres, 1734.', explica:'Sallé ficou famosa pela **expressão** e por dançar Pigmalião de túnica, cabelos soltos e sem máscara.'}

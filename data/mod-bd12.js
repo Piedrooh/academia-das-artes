@@ -12,7 +12,7 @@ aulas: [
     {t:'p', x:'Seu parceiro de trabalho e de vida foi o compositor **John Cage**, conhecido por usar silêncio, ruídos e o acaso na música. Em 1953, Cunningham fundou sua companhia, que funcionou até 2011, dois anos depois da morte dele.'},
     {t:'h', x:'O acaso e a independência'},
     {t:'lista', itens:[
-      '**Acaso:** Cunningham jogava moedas ou consultava o I Ching, o antigo livro chinês, para decidir a ordem das frases, a direção, quantos bailarinos entravam.',
+      '**Acaso:** Cunningham jogava moedas ou consultava o I Ching, o antigo livro chinês, para decidir a ordem das frases, a direção e quantos bailarinos entravam.',
       '**Música independente:** dança e música eram criadas separadamente e só se encontravam perto da estreia. Uma não ilustra a outra; elas apenas acontecem ao mesmo tempo.',
       '**Espaço sem centro:** qualquer ponto do palco podia ser importante. Vários acontecimentos ocorriam ao mesmo tempo, e o público escolhia para onde olhar.',
       '**Artistas visuais:** cenários e figurinos de Robert Rauschenberg, Jasper Johns e Andy Warhol, também criados à parte.'
@@ -59,10 +59,10 @@ aulas: [
   blocos: [
     {t:'p', x:'**Pina Bausch** (1940 a 2009) nasceu em Solingen, na Alemanha. Estudou na Escola Folkwang com Kurt Jooss, que você conheceu no Módulo 8, e depois em Nova York, na Juilliard. Em 1973 assumiu o balé do teatro de Wuppertal, que se tornou o **Tanztheater Wuppertal**.'},
     {t:'img', obra:'bausch'},
-    {t:'p', x:'O **teatro-dança** (Tanztheater) mistura dança, fala, gestos cotidianos, canções e cenas repetidas. Bausch criava fazendo perguntas aos bailarinos, sobre infância, medo, desejo, saudade, e montava a peça com as respostas. Ela dizia que se interessava menos por como as pessoas se movem do que pelo que as move.'},
+    {t:'p', x:'O **teatro-dança** (Tanztheater) mistura dança, fala, gestos cotidianos, canções e cenas repetidas. Bausch criava fazendo perguntas aos bailarinos sobre infância, medo, desejo e saudade, e montava a peça com as respostas. Ela dizia que se interessava menos por como as pessoas se movem do que pelo que as move.'},
     {t:'h', x:'Duas obras essenciais'},
     {t:'p', x:'Em **A Sagração da Primavera** (1975), sobre a música de Stravinsky, o palco é coberto de terra. Homens e mulheres correm, caem, se sujam. Um vestido vermelho passa de mão em mão entre as mulheres até chegar à escolhida, que dança até a exaustão. É uma das versões mais fortes da obra desde Nijinsky, em 1913.'},
-    {t:'p', x:'Em **Café Müller** (1978), com música de Purcell, mulheres de camisola andam de olhos fechados por um café cheio de mesas e cadeiras, e um homem as afasta do caminho para que não se choquem. Um casal repete um abraço que sempre se desfaz. A própria Bausch dançava nessa peça.'},
+    {t:'p', x:'Em **Café Müller** (1978), com música de Purcell, mulheres de camisola andam de olhos fechados por um café cheio de mesas e cadeiras, e um homem afasta as cadeiras do caminho para que elas não se choquem. Um casal repete um abraço que sempre se desfaz. A própria Bausch dançava nessa peça.'},
     {t:'cur', x:'O cineasta Pedro Almodóvar abriu o filme Fale com Ela (2002) com uma cena de Café Müller, e Wim Wenders fez o filme Pina (2011), em 3D, como homenagem depois da morte dela.'},
     {t:'video', titulo:'Café Müller', x:'Observe a repetição: o mesmo gesto, várias vezes, vai ganhando outro sentido.', busca:'Pina Bausch Cafe Muller'}
   ],
@@ -90,7 +90,7 @@ aulas: [
   blocos: [
     {t:'p', x:'A dança contemporânea de hoje não tem uma escola única. Os coreógrafos misturam técnica clássica, dança moderna, improvisação, tradições de outros países e teatro. Três nomes mostram essa variedade.'},
     {t:'h', x:'Ohad Naharin e o Gaga'},
-    {t:'p', x:'O israelense **Ohad Naharin** (nascido em 1952) dirigiu a **Batsheva Dance Company**, de Tel Aviv, de 1990 a 2018. Ele criou o **Gaga**, uma linguagem de movimento ensinada sem espelho: o professor fala imagens, como "flutuar" ou "sentir o corpo derretendo", e cada um explora as sensações, sem copiar formas. Obras como Minus 16 (1999) chegam a chamar pessoas da plateia para dançar.'},
+    {t:'p', x:'O israelense **Ohad Naharin** (nascido em 1952) dirigiu a **Batsheva Dance Company**, de Tel Aviv, de 1990 a 2018. Ele criou o **Gaga**, uma linguagem de movimento ensinada sem espelho: o professor descreve imagens, como "flutuar" ou "sentir o corpo derretendo", e cada um explora as sensações, sem copiar formas. Obras como Minus 16 (1999) chegam a chamar pessoas da plateia para dançar.'},
     {t:'video', titulo:'Ohad Naharin e a Batsheva', x:'Repare na soltura do corpo e nas mudanças bruscas de energia.', busca:'Ohad Naharin Batsheva Minus 16'},
     {t:'h', x:'Akram Khan e Crystal Pite'},
     {t:'p', x:'O britânico **Akram Khan** (nascido em 1974), de família de Bangladesh, formou-se no **kathak**, a dança clássica do norte da Índia, e o funde com a dança contemporânea: giros, pés que marcam o ritmo, braços precisos. Em 2016 criou uma nova **Giselle** para o English National Ballet, ambientada entre trabalhadores migrantes de uma fábrica fechada.'},

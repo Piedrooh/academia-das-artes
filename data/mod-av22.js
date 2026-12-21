@@ -8,7 +8,7 @@ aulas: [
   titulo: 'Goya',
   resumo: 'O pintor da corte espanhola que mostrou a violência da guerra e os monstros da mente.',
   blocos: [
-    {t:'p', x:'Francisco de Goya (1746 a 1828) fez uma carreira de sucesso como pintor da corte espanhola, retratando reis e nobres. Por volta de 1792 e 1793, uma doença grave o deixou **surdo**. A partir daí, sua obra ficou cada vez mais pessoal, sombria e livre.'},
+    {t:'p', x:'Francisco de Goya (1746 a 1828) fez uma carreira de sucesso como pintor da corte espanhola, retratando reis e nobres. Entre 1792 e 1793, uma doença grave o deixou **surdo**. A partir daí, sua obra ficou cada vez mais pessoal, sombria e livre.'},
     {t:'p', x:'Em 1799 ele publicou **Os Caprichos**, uma série de gravuras que zomba da superstição, da Igreja e dos costumes da época. A mais famosa é **O sono da razão produz monstros**.'},
     {t:'h', x:'A guerra contra Napoleão'},
     {t:'img', obra:'tresmaio'},
@@ -80,7 +80,7 @@ aulas: [
   titulo: 'A fotografia muda tudo',
   resumo: 'Uma imagem feita pela luz, sem pincel: o que isso mudou para os pintores.',
   blocos: [
-    {t:'p', x:'A **câmara escura**, uma caixa com um furo que projeta a imagem do lado de fora, era conhecida havia séculos. O difícil era **fixar** essa imagem. Por volta de 1826 e 1827, o francês Nicéphore Niépce conseguiu registrar a vista da janela da sua casa numa placa de metal coberta com uma substância sensível à luz. Foram necessárias muitas horas de exposição.'},
+    {t:'p', x:'A **câmara escura**, uma caixa com um furo que projeta dentro dela a imagem do que está do lado de fora, era conhecida havia séculos. O difícil era **fixar** essa imagem. Entre 1826 e 1827, o francês Nicéphore Niépce conseguiu registrar a vista da janela da sua casa numa placa de metal coberta com uma substância sensível à luz. Foram necessárias muitas horas de exposição.'},
     {t:'h', x:'O daguerreótipo'},
     {t:'img', obra:'daguerre'},
     {t:'p', x:'Louis Daguerre, que tinha sido sócio de Niépce, criou um processo mais rápido e nítido: o **daguerreótipo**, uma imagem única sobre uma placa de cobre prateada, sem negativo. Em 1839 o governo francês comprou o invento e o ofereceu ao mundo. No Boulevard du Temple (1838), a rua parece vazia porque a exposição durava vários minutos, e o que se movia não ficava registrado. Só um homem que parou para engraxar as botas apareceu.'},

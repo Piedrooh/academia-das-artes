@@ -1,7 +1,7 @@
 /* Módulo 5 de artes visuais: Grécia Clássica e Helenística */
 window.MODULOS = window.MODULOS || {};
 window.MODULOS.av05 = {
-intro: 'Em poucas décadas depois de 480 a.C., a escultura grega abandona a rigidez do kouros e aprende a ficar de pé com naturalidade, apoiando o peso numa perna só. Neste módulo você acompanha esse caminho: o estilo severo, a Acrópole de Atenas, os cânones de Policleto e Praxíteles e, depois de Alexandre, o drama e o movimento do período helenístico.',
+intro: 'Nas décadas em torno de 480 a.C., a escultura grega abandona a rigidez do kouros e aprende a ficar de pé com naturalidade, apoiando o peso numa perna só. Neste módulo você acompanha esse caminho: o estilo severo, a Acrópole de Atenas, os cânones de Policleto e Praxíteles e, depois de Alexandre, o drama e o movimento do período helenístico.',
 
 aulas: [
 {
@@ -26,7 +26,7 @@ aulas: [
   blocos: [
     {t:'p', x:'Em 480 a.C., os persas saquearam Atenas e destruíram os templos da **Acrópole**, a colina sagrada da cidade. Décadas depois, sob a liderança de **Péricles**, os atenienses reconstruíram tudo em mármore, num programa que incluiu os Propileus (a entrada monumental), o pequeno templo de Atena Nike, o Erecteion, com suas **cariátides**, e o Partenon.'},
     {t:'img', obra:'partenon'},
-    {t:'p', x:'O **Partenon** foi construído entre 447 e 432 a.C., pelos arquitetos **Ictino** e **Calícrates**, com as esculturas sob a direção de **Fídias**. É um templo de ordem dórica, todo em mármore do monte Pentélico, dedicado a Atena Partenos, a virgem protetora da cidade. Dentro ficava a estátua da deusa feita por Fídias, com cerca de 12 metros, de ouro e marfim, que se perdeu.'},
+    {t:'p', x:'O **Partenon** foi construído entre 447 e 432 a.C. pelos arquitetos **Ictino** e **Calícrates**, com as esculturas sob a direção de **Fídias**. É um templo de ordem dórica, todo em mármore do monte Pentélico, dedicado a Atena Partenos, a virgem protetora da cidade. Dentro ficava a estátua da deusa feita por Fídias, com cerca de 12 metros, de ouro e marfim, que se perdeu.'},
     {t:'h', x:'Métopas, frontões e friso'},
     {t:'lista', itens:[
       '**Métopas:** 92 placas em relevo na parte de fora, com lutas míticas, como gregos contra centauros e deuses contra gigantes.',

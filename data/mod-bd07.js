@@ -67,7 +67,7 @@ aulas: [
     {t:'h', x:'Um solo de três minutos'},
     {t:'p', x:'**A Morte do Cisne** foi criada por Fokine para Pavlova por volta de 1905 (algumas fontes dizem 1907), para um concerto beneficente em São Petersburgo. A música é O Cisne, de Saint-Saëns, peça para violoncelo do Carnaval dos Animais. O cisne atravessa o palco em **bourrées**, passinhos rápidos na ponta, os braços ondulam como asas, e no fim ele se dobra e morre.'},
     {t:'p', x:'O solo é simples na técnica e enorme na interpretação: cada bailarina que o dança hoje mostra uma morte diferente, resistente, serena ou desesperada.'},
-    {t:'p', x:'Com sua própria companhia, Pavlova levou o balé a lugares onde ele nunca tinha chegado: Estados Unidos, América Latina, Índia, Japão, Austrália. Passou também pela América do Sul, inclusive pelo Brasil, e para muita gente foi a primeira bailarina vista na vida.'},
+    {t:'p', x:'Com sua própria companhia, Pavlova levou o balé a lugares onde ele era pouco conhecido: Estados Unidos, América Latina, Índia, Japão, Austrália. Passou também pela América do Sul, inclusive pelo Brasil, e para muita gente foi a primeira bailarina vista na vida.'},
     {t:'cur', x:'Pavlova morreu em 1931, em Haia, durante uma turnê. Conta a lenda que suas últimas palavras foram um pedido para preparar o figurino de cisne. A história é repetida há quase um século, mas não há como comprovar.'},
     {t:'video', titulo:'A Morte do Cisne', x:'Repare que os pés quase nunca param: as bourrées dão a impressão de um cisne deslizando na água.', busca:'The Dying Swan Fokine Saint-Saens ballet'}
   ],

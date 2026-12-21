@@ -63,7 +63,7 @@ aulas: [
     {t:'p', x:'**Pearl Primus** (1919 a 1994) nasceu em Trinidad e cresceu em Nova York. Estreou em 1943 e ficou famosa pelos saltos altíssimos e pela força. Nos anos 1940, em **Strange Fruit**, dançou o poema sobre os linchamentos no sul dos Estados Unidos; em The Negro Speaks of Rivers, um poema de Langston Hughes.'},
     {t:'p', x:'Primus viajou pela África a partir de 1948 para estudar as danças locais e, mais tarde, doutorou-se em antropologia. Para as duas, dançar era também pesquisar e preservar uma herança.'}
   ],
-  pergunta: {q:'O que caracteriza a técnica Dunham?', opcoes:['Só movimentos de balé clássico, na ponta','A mistura de balé, dança moderna e movimentos afro-caribenhos, com isolamentos','A queda e recuperação de Humphrey, sem outras influências','Gestos de mão codificados como os da dança indiana'], certa:1, dica:'Lembre da pesquisa dela no Caribe.', explica:'A **técnica Dunham** une balé, dança moderna e danças afro-caribenhas, com **isolamentos** e pelve livre.'}
+  pergunta: {q:'O que caracteriza a técnica Dunham?', opcoes:['Só movimentos de balé clássico, na ponta','A mistura de balé, dança moderna e movimentos afro-caribenhos, com isolamentos','A queda e recuperação de Humphrey, sem outras influências','Gestos de mão codificados como os da dança indiana'], certa:1, dica:'Lembre a pesquisa dela no Caribe.', explica:'A **técnica Dunham** une balé, dança moderna e danças afro-caribenhas, com **isolamentos** e pelve livre.'}
 },
 {
   titulo: 'Alvin Ailey e Revelations',
@@ -78,7 +78,7 @@ aulas: [
     {t:'video', titulo:'Revelations', x:'No início, os bailarinos em grupo erguem os braços abertos como asas; repare nas mãos abertas e no tronco curvado.', busca:'Alvin Ailey Revelations'},
     {t:'obs', x:'Em 1971 Ailey criou o solo Cry para **Judith Jamison**, dedicado "a todas as mulheres negras, especialmente às nossas mães". Ela depois dirigiu a companhia.'}
   ],
-  pergunta: {q:'Sobre que música Revelations é dançada?', opcoes:['Spirituals e cantos gospel','Sinfonias de Tchaikovsky','Jazz de big band','Música eletrônica'], certa:0, dica:'Lembre da igreja batista da infância de Ailey.', explica:'**Revelations** usa **spirituals** e gospel, a música das igrejas afro-americanas que Ailey conheceu no Texas.'}
+  pergunta: {q:'Sobre que música Revelations é dançada?', opcoes:['Spirituals e cantos gospel','Sinfonias de Tchaikovsky','Jazz de big band','Música eletrônica'], certa:0, dica:'Lembre a igreja batista da infância de Ailey.', explica:'**Revelations** usa **spirituals** e gospel, a música das igrejas afro-americanas que Ailey conheceu no Texas.'}
 },
 {
   titulo: 'A dança moderna nos musicais e no cinema',
@@ -134,14 +134,14 @@ leitura: [
    passos:[
     {q:'Passo 1, o que se vê. Como está o corpo da bailarina?', opcoes:['Inclinado para trás, fora do eixo, com um braço erguido','Reto e vertical, em quinta posição','Deitado no chão','Sentado num banco'], certa:0, dica:'Trace uma linha da cabeça ao pé.', explica:'O corpo está **inclinado**, fora do eixo vertical que o balé busca.'},
     {q:'Passo 2, como foi feito. Que princípio de Humphrey essa pose antecipa?', opcoes:['A contração e relaxamento','O isolamento das partes do corpo','A queda e recuperação','A mímica do balé clássico'], certa:2, dica:'Ela está prestes a perder o equilíbrio.', explica:'É a **queda e recuperação**: o corpo cede ao peso e depois se recupera.'},
-    {q:'Passo 3, o que significa. Por que o desequilíbrio é tão importante para Humphrey?', opcoes:['Porque ela não sabia se equilibrar','Porque o equilíbrio parado e a queda completa são imóveis, e a dança vive entre eles','Porque era proibido ficar em pé no palco','Porque assim a foto ficava mais nítida'], certa:1, dica:'Lembre do arco entre duas mortes.', explica:'O **arco entre duas mortes**: a vida da dança está no caminho entre o equilíbrio e a queda.'},
+    {q:'Passo 3, o que significa. Por que o desequilíbrio é tão importante para Humphrey?', opcoes:['Porque ela não sabia se equilibrar','Porque o equilíbrio parado e a queda completa são imóveis, e a dança vive entre eles','Porque era proibido ficar em pé no palco','Porque assim a foto ficava mais nítida'], certa:1, dica:'Lembre o arco entre duas mortes.', explica:'O **arco entre duas mortes**: a vida da dança está no caminho entre o equilíbrio e a queda.'},
     {q:'Passo 4, contexto. Quem herdou e desenvolveu essas ideias numa técnica própria?', opcoes:['Martha Graham','Alvin Ailey','Agnes de Mille','José Limón'], certa:3, dica:'Ele foi bailarino da companhia Humphrey-Weidman.', explica:'**José Limón**, que convidou Humphrey para dirigir sua companhia. A técnica Limón usa peso, queda, rebote e suspensão, e não a contração seca de Graham.'}
    ]},
   {obra:'dunham', titulo:'Katherine Dunham por Van Vechten', intro:'Um retrato que conta a pesquisa de uma antropóloga que dançava.',
    passos:[
     {q:'Passo 1, o que se vê. Que elementos chamam a atenção na roupa?', opcoes:['Tutu branco e sapatilhas','Terno escuro e gravata','Um grande chapéu de palha e um vestido estampado de flores','Uma malha lisa e pés descalços'], certa:2, dica:'Olhe em volta do rosto.', explica:'O **chapéu de palha** e o vestido estampado lembram as roupas do Caribe.'},
     {q:'Passo 2, como foi feito. Que tipo de imagem é esta?', opcoes:['Um retrato posado em estúdio','Uma foto tirada durante um espetáculo','Uma pintura a óleo','Um fotograma de filme'], certa:0, dica:'Repare no tecido arrumado ao fundo.', explica:'É um **retrato posado**, com fundo arranjado pelo fotógrafo Carl Van Vechten.'},
-    {q:'Passo 3, o que significa. O que o figurino diz sobre a obra de Dunham?', opcoes:['Que ela dançava só balé clássico','Que ela levava ao palco as culturas afro-caribenhas que pesquisou','Que ela era estilista de moda','Que ela dançava musicais de faroeste'], certa:1, dica:'Lembre das viagens dela em 1935 e 1936.', explica:'Dunham trouxe ao palco as danças **afro-caribenhas** que estudou como antropóloga.'},
+    {q:'Passo 3, o que significa. O que o figurino diz sobre a obra de Dunham?', opcoes:['Que ela dançava só balé clássico','Que ela levava ao palco as culturas afro-caribenhas que pesquisou','Que ela era estilista de moda','Que ela dançava musicais de faroeste'], certa:1, dica:'Lembre as viagens dela em 1935 e 1936.', explica:'Dunham trouxe ao palco as danças **afro-caribenhas** que estudou como antropóloga.'},
     {q:'Passo 4, contexto. O que aconteceu com Dunham no Brasil em 1950?', opcoes:['Ela abriu uma escola no Rio de Janeiro','Ela dançou no Theatro Municipal com o Bolshoi','Ela gravou um filme em Salvador','Ela foi recusada num hotel de São Paulo, e o caso ajudou a aprovar a Lei Afonso Arinos'], certa:3, dica:'Uma lei de 1951.', explica:'O caso do hotel em São Paulo virou escândalo e contribuiu para a **Lei Afonso Arinos** (1951), contra a discriminação racial.'}
    ]}
 ],

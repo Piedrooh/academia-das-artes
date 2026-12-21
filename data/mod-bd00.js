@@ -12,7 +12,7 @@ aulas: [
     {t:'svg', id:'pes', leg:'As cinco posições dos pés, vistas de cima, com a plateia embaixo. O ponto marca o calcanhar; o pé mais escuro é o da frente.'},
     {t:'lista', itens:[
       '**Primeira:** calcanhares juntos, pés abertos para fora.',
-      '**Segunda:** pés abertos para fora e afastados, mais ou menos um pé de distância entre os calcanhares.',
+      '**Segunda:** pés abertos para fora e afastados, com mais ou menos um pé de distância entre os calcanhares.',
       '**Terceira:** o calcanhar do pé da frente encosta no meio do pé de trás. Hoje é pouco usada, mais em aulas para iniciantes.',
       '**Quarta:** um pé na frente do outro, afastados mais ou menos um pé, cruzados.',
       '**Quinta:** pés totalmente cruzados e juntos; o calcanhar da frente encosta nos dedos do pé de trás.'
@@ -57,7 +57,7 @@ aulas: [
   blocos: [
     {t:'p', x:'A aula de balé tem uma ordem quase fixa, e quem dança profissionalmente faz essa aula todos os dias, mesmo em dia de espetáculo. A ideia é aquecer o corpo do mais simples ao mais complexo, das partes para o todo.'},
     {t:'h', x:'A barra'},
-    {t:'p', x:'A primeira parte, que costuma durar uns 40 minutos, é feita apoiada numa barra de madeira presa à parede. A sequência típica é: **pliés, tendus, jetés, rond de jambe a terre, fondus, frappés, adágio** (développés) e **grand battements**, terminando com alongamentos. A barra trabalha o en dehors, o equilíbrio e a força dos pés.'},
+    {t:'p', x:'A primeira parte, que costuma durar uns 40 minutos, é feita apoiada numa barra de madeira presa à parede. A sequência típica é: **pliés, tendus, jetés, rond de jambe à terre, fondus, frappés, adágio** (développés) e **grand battements**, terminando com alongamentos. A barra trabalha o en dehors, o equilíbrio e a força dos pés.'},
     {t:'img', obra:'aula_degas'},
     {t:'p', x:'*A aula de dança*, de Degas, mostra uma sala da Ópera de Paris num momento de pausa. O velho mestre Jules Perrot, de bengala, comanda a turma; algumas alunas ensaiam, outras se coçam, ajeitam a roupa ou conversam. Degas pintou dezenas de cenas assim, mais interessado nos bastidores do que no espetáculo.'},
     {t:'h', x:'O centro'},
@@ -83,9 +83,9 @@ aulas: [
       '**Primeiros bailarinos:** dançam os papéis principais. O título varia: principal, étoile em Paris, prima ballerina em algumas tradições.'
     ]},
     {t:'img', obra:'etoile'},
-    {t:'p', x:'Em *A Estrela*, Degas mostra uma primeira bailarina sozinha no palco, vista de cima, como de um camarote. Atrás do cenário, à esquerda, um homem de casaca preta observa: eram os assinantes ricos da Ópera, que podiam circular pelos bastidores.'},
+    {t:'p', x:'Em *A Estrela*, Degas mostra uma primeira bailarina sozinha no palco, vista de cima, como de um camarote. Atrás do cenário, à esquerda, um homem de casaca preta observa: era um dos assinantes ricos da Ópera, que podiam circular pelos bastidores.'},
     {t:'h', x:'Mímica e divertissement'},
-    {t:'p', x:'Para contar a história sem palavras, o balé clássico usa uma **mímica** codificada: apontar o dedo anelar quer dizer casamento, girar as mãos acima da cabeça quer dizer dançar, mãos cruzadas com punhos fechados querem dizer morte. Os **divertissements** são números de dança que param a história para mostrar virtuosismo, como as danças nacionais (espanhola, húngara, russa) no terceiro ato de *O Lago dos Cisnes*.'},
+    {t:'p', x:'Para contar a história sem palavras, o balé clássico usa uma **mímica** codificada: apontar para o dedo anelar quer dizer casamento, girar as mãos acima da cabeça quer dizer dançar, mãos cruzadas com punhos fechados querem dizer morte. Os **divertissements** são números de dança que param a história para mostrar virtuosismo, como as danças nacionais (espanhola, húngara, russa) no terceiro ato de *O Lago dos Cisnes*.'},
     {t:'video', titulo:'Dança dos pequenos cisnes, O Lago dos Cisnes', x:'Quatro bailarinas de braços entrelaçados, em perfeita sincronia, no segundo ato. É um exemplo de como o corpo de baile vira um só desenho.', busca:'Dance of the Little Swans Swan Lake Act 2'},
     {t:'video', titulo:'Entrada das Sombras, La Bayadère', x:'Uma fila de bailarinas desce uma rampa repetindo a mesma arabesque, uma atrás da outra. É um dos grandes momentos do corpo de baile.', busca:'La Bayadere Kingdom of the Shades entrance'}
   ],
@@ -122,7 +122,7 @@ aulas: [
     {t:'h', x:'Figurino, cenário e luz'},
     {t:'p', x:'O **tutu romântico**, longo até o meio da canela, dá leveza etérea, como em *Giselle*. O **tutu clássico**, curto e armado como um prato, deixa as pernas inteiras visíveis para mostrar a técnica. O cenário situa a história; a luz cria clima e dirige o olhar, como o ponto focal de um quadro.'},
     {t:'img', obra:'pavlova'},
-    {t:'p', x:'Anna Pavlova em *A Morte do Cisne*, solo criado por Mikhail Fokine para ela em 1905, com a música *O Cisne*, de Saint-Saëns. Em poucos minutos, só com os braços ondulando e os pés em pontas pequenas e rápidas, ela mostrava um cisne morrendo. Pavlova dançou esse solo milhares de vezes pelo mundo, inclusive no Brasil.'},
+    {t:'p', x:'Anna Pavlova em *A Morte do Cisne*, solo criado por Mikhail Fokine para ela em 1905, com a música *O Cisne*, de Saint-Saëns. Em poucos minutos, só com os braços ondulando e os pés em pequenos passos rápidos na ponta, ela mostrava um cisne morrendo. Pavlova dançou esse solo milhares de vezes pelo mundo, inclusive no Brasil.'},
     {t:'h', x:'Os quatro passos para ler uma dança'},
     {t:'lista', itens:['**1. Quem dança:** um solista, um casal, o corpo de baile?','**2. Que passos aparecem:** saltos, giros, equilíbrios, mímica?','**3. Como usam o espaço:** centro, diagonal, círculo, linhas?','**4. Como conversam com a música:** seguem, contrastam, dialogam?']}
   ],
@@ -134,9 +134,9 @@ obras: {
   barra: {titulo:'Bailarinas na barra', autor:'Edgar Degas', data:'1877', tecnica:'Técnica mista sobre tela (tinta a óleo diluída)', local:'Metropolitan Museum of Art, Nova York', img:'barra.webp', alt:'Duas bailarinas de tutu branco com uma perna apoiada na barra, numa sala de assoalho claro, com um regador no canto', credito:'Edgar Degas, Metropolitan Museum of Art, CC0.',
     texto:['Duas alunas alongam com a perna na barra, quase iguais, como se uma fosse o eco da outra. O ponto de vista é alto e o assoalho ocupa boa parte do quadro.','Degas diluía a tinta a óleo com terebintina para conseguir um aspecto opaco e seco, parecido com o pastel. No canto esquerdo, um regador: servia para molhar o chão de madeira.'],
     observar:['As duas figuras repetindo o mesmo desenho.','O grande espaço vazio do assoalho.','O regador no canto, quase uma "assinatura" do cotidiano.']},
-  aula_degas: {titulo:'A aula de dança', autor:'Edgar Degas', data:'1874', tecnica:'Óleo sobre tela', local:'Metropolitan Museum of Art, Nova York', img:'aula_degas.webp', alt:'Sala de dança com muitas bailarinas de tutu, um velho mestre de bengala à direita e uma aluna de costas em primeiro plano', credito:'Edgar Degas, Metropolitan Museum of Art, CC0.',
+  aula_degas: {titulo:'A aula de dança', autor:'Edgar Degas', data:'1874', tecnica:'Óleo sobre tela', local:'Metropolitan Museum of Art, Nova York', img:'aula_degas.webp', alt:'Sala de dança com muitas bailarinas de tutu, um velho mestre de bengala à direita e uma aluna de cabeça baixa em primeiro plano', credito:'Edgar Degas, Metropolitan Museum of Art, CC0.',
     texto:['Uma turma da Ópera de Paris espera ou ensaia diante do mestre Jules Perrot, bailarino e coreógrafo famoso do período romântico, aqui já velho, apoiado numa bengala.','Degas monta a cena com cortes e ângulos inspirados na fotografia e nas gravuras japonesas: figuras cortadas pela borda, primeiro plano muito próximo, um espaço que foge em diagonal.'],
-    observar:['O mestre de bengala, centro da autoridade da sala.','A aluna de costas, com laço vermelho, em primeiro plano.','Os gestos cotidianos: coçar as costas, ajeitar o brinco, conversar.']},
+    observar:['O mestre de bengala, centro da autoridade da sala.','A aluna em primeiro plano, com enfeite vermelho no cabelo.','Os gestos cotidianos: coçar as costas, ajeitar o brinco, conversar.']},
   etoile: {titulo:'A Estrela (L\'Étoile)', autor:'Edgar Degas', data:'c. 1876 a 1878', tecnica:'Pastel sobre monotipia', local:'Museu d\'Orsay, Paris', img:'etoile.webp', alt:'Bailarina de tutu branco em arabesque no palco, vista de cima, com um homem de preto meio escondido atrás do cenário', credito:'Edgar Degas, Museu d\'Orsay, via Wikimedia Commons, domínio público.',
     texto:['Vista de cima, como de um camarote, a primeira bailarina termina um movimento no palco iluminado. O resto do espaço é vazio, e o cenário é só uma mancha de cor.','À esquerda, atrás do cenário, um homem de casaca observa. Os assinantes ricos da Ópera tinham acesso aos bastidores, e a relação entre eles e as jovens bailarinas, quase sempre pobres, era uma realidade incômoda que Degas registrou.'],
     observar:['O ponto de vista alto, de camarote.','A luz de ribalta vindo de baixo, iluminando o rosto e o tutu.','O homem de preto, meio escondido.']},
@@ -146,11 +146,11 @@ obras: {
 },
 ordemObras: ['barra','aula_degas','etoile','pavlova'],
 
-leituraIntro: 'Três quadros de Degas, o pintor das bailarinas, lidos como se fossem cenas de dança. Os quatro passos: quem dança, que passos aparecem, como usam o espaço e como conversam com a música ou o momento.',
+leituraIntro: 'Dois quadros de Degas, o pintor das bailarinas, lidos como se fossem cenas de dança, e um diagrama das posições. Os quatro passos: quem dança, que passos aparecem, como usam o espaço e como conversam com a música ou o momento.',
 leitura: [
   {obra:'aula_degas', titulo:'A aula de dança, de Degas', intro:'Uma sala da Ópera de Paris em 1874.',
    passos:[
-    {q:'Passo 1, quem dança. Quem comanda a sala?', opcoes:['A aluna de laço vermelho','O mestre de bengala, à direita','O pianista','Ninguém'], certa:1, dica:'Procure a única figura masculina em pé.', explica:'O mestre **Jules Perrot**, de bengala, que ele usava também para marcar o ritmo.'},
+    {q:'Passo 1, quem dança. Quem comanda a sala?', opcoes:['A aluna com enfeite vermelho no cabelo','O mestre de bengala, à direita','O pianista','Ninguém'], certa:1, dica:'Procure a única figura masculina em pé.', explica:'O mestre **Jules Perrot**, de bengala, que ele usava também para marcar o ritmo.'},
     {q:'Passo 2, que passos aparecem. A bailarina no centro, ao fundo, está em que tipo de exercício?', opcoes:['Um grand jeté atravessando a sala','Uma pose de demonstração, no centro, sem barra','Um exercício deitada no chão','Uma pirouette apoiada na barra'], certa:1, dica:'Ela está sozinha, sem apoio, diante do mestre.', explica:'Ela está no **centro**, provavelmente mostrando uma sequência ao mestre, enquanto as outras esperam.'},
     {q:'Passo 3, o espaço. Como Degas organiza o espaço?', opcoes:['Simetria perfeita','Uma diagonal que foge para o fundo, com figuras cortadas pela borda','Fundo dourado','Tudo no mesmo plano'], certa:1, dica:'Siga as tábuas do assoalho.', explica:'O assoalho cria uma **diagonal** forte. As figuras cortadas pela borda lembram uma fotografia.'},
     {q:'Passo 4, o momento. O que o quadro mostra mais: o espetáculo ou os bastidores?', opcoes:['O espetáculo, com plateia','Os bastidores: a espera, o cansaço e os gestos do dia a dia','Uma festa','Um casamento'], certa:1, dica:'Repare nas alunas se coçando e ajeitando a roupa.', explica:'Degas se interessava pelo **trabalho** por trás da beleza: a espera, o esforço, os gestos sem pose.'}
@@ -159,7 +159,7 @@ leitura: [
    passos:[
     {q:'Passo 1, quem dança. Quem está em destaque?', opcoes:['O corpo de baile','Uma primeira bailarina, sozinha','Um casal','Uma criança'], certa:1, dica:'O título já diz.', explica:'É a **étoile**, a estrela, título das primeiras bailarinas da Ópera de Paris.'},
     {q:'Passo 2, que passos aparecem. Que tipo de posição a bailarina faz, com uma perna estendida atrás?', opcoes:['Plié','Uma pose próxima da arabesque','Grand plié','Quinta posição'], certa:1, dica:'Uma perna sustenta, a outra se estende para trás.', explica:'Uma pose próxima da **arabesque**, provavelmente no fim de uma variação.'},
-    {q:'Passo 3, o espaço. De onde parece que olhamos a cena?', opcoes:['Do fosso da orquestra','De cima, de um camarote','De dentro da coxia','Do fundo do palco'], certa:1, dica:'Repare como o chão do palco ocupa a parte de cima do quadro.', explica:'O ponto de vista é **alto**, como de um camarote lateral.'},
+    {q:'Passo 3, o espaço. De onde parece que olhamos a cena?', opcoes:['Do fosso da orquestra','De cima, de um camarote','De dentro da coxia','Do fundo do palco'], certa:1, dica:'Repare como o chão do palco ocupa boa parte do quadro.', explica:'O ponto de vista é **alto**, como de um camarote lateral.'},
     {q:'Passo 4, o momento. Quem é o homem de preto atrás do cenário?', opcoes:['O coreógrafo','Um assinante rico da Ópera, com acesso aos bastidores','O maquinista','Um bailarino'], certa:1, dica:'Ele está de casaca, observando.', explica:'Os **assinantes** da Ópera circulavam pelos bastidores. Degas registra essa presença, que fazia parte da vida das bailarinas.'}
    ]},
   {svg:'pes', titulo:'As cinco posições', intro:'Uma leitura de diagrama, para fixar as posições.',

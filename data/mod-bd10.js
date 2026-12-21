@@ -8,9 +8,9 @@ aulas: [
   titulo: 'De Apollo à School of American Ballet',
   resumo: 'Um aluno da escola de Petipa que aprendeu, com Stravinsky, a cortar o que sobra.',
   blocos: [
-    {t:'p', x:'**George Balanchine** (1904 a 1983) nasceu em São Petersburgo com o nome de Georgi Balanchivadze. Estudou na Escola Imperial de balé e dançou no Teatro Mariinsky, a casa de Petipa. Ainda menino, apareceu como figurante em A Bela Adormecida, experiência que ele sempre lembrou como decisiva. Estudou também piano no conservatório, e isso marcou tudo o que fez depois.'},
+    {t:'p', x:'**George Balanchine** (1904 a 1983) nasceu em São Petersburgo com o nome de Georgi Balanchivadze. Estudou na Escola Imperial de Balé e dançou no Teatro Mariinsky, a casa de Petipa. Ainda menino, apareceu como figurante em A Bela Adormecida, experiência que ele sempre lembrou como decisiva. Estudou também piano no conservatório, e isso marcou tudo o que fez depois.'},
     {t:'img', obra:'balanchine'},
-    {t:'p', x:'Em 1924, numa pequena turnê pela Europa, ele e alguns colegas não voltaram à União Soviética. Em Paris, Serguei Diaghilev o contratou para os **Ballets Russes**, que você conheceu no módulo 7, e simplificou seu nome para Balanchine.'},
+    {t:'p', x:'Em 1924, numa pequena turnê pela Europa, ele e alguns colegas não voltaram à União Soviética. Em Paris, Serguei Diaghilev o contratou para os **Ballets Russes**, que você conheceu no Módulo 7, e simplificou seu nome para Balanchine.'},
     {t:'h', x:'Apollo (1928)'},
     {t:'p', x:'Com música de Igor Stravinsky, **Apollon musagète** mostra o jovem deus Apolo e três musas: Calíope, da poesia, Polímnia, da mímica, e Terpsícore, da dança. Os passos são clássicos, mas as linhas são limpas, angulosas e às vezes inesperadas. Aqui nasce o **balé neoclássico**: o vocabulário de Petipa, despido de enfeites.'},
     {t:'p', x:'Balanchine disse que Apollo foi a virada da sua vida: a partitura de Stravinsky lhe ensinou que ele podia ousar não usar todas as suas ideias, e eliminar. Diaghilev morreu em 1929, e os Ballets Russes se desfizeram.'},
@@ -84,11 +84,11 @@ aulas: [
     {t:'h', x:'O balé é mulher'},
     {t:'p', x:'"O balé é mulher", dizia Balanchine. Nas obras dele, a bailarina é o centro, e o homem quase sempre a apresenta, a apoia e a admira. Ele formou bailarinas rápidas, musicais e corajosas, capazes de se lançar fora do equilíbrio.'},
     {t:'img', obra:'farrell'},
-    {t:'p', x:'A mais famosa delas foi **Suzanne Farrell**, que entrou na companhia em 1961, ainda adolescente. Balanchine criou para ela Don Quixote (1965), com música de Nicolas Nabokov, em que ela era Dulcineia, a dama ideal do cavaleiro. Em algumas récitas da estreia, o próprio Balanchine fez o papel de Dom Quixote.'},
+    {t:'p', x:'A mais famosa delas foi **Suzanne Farrell**, que entrou na companhia em 1961, ainda adolescente. Balanchine criou para ela Don Quixote (1965), com música de Nicolas Nabokov, em que ela era Dulcineia, a dama ideal do cavaleiro. Na estreia e em algumas récitas, o próprio Balanchine fez o papel de Dom Quixote.'},
     {t:'img', obra:'schorer'},
     {t:'p', x:'Outras levaram adiante o que aprenderam. **Suki Schorer**, que dançou no NYCB de 1959 a 1972, passou décadas ensinando na School of American Ballet e escreveu um livro sobre a técnica Balanchine. Na foto, ela dança Stars and Stripes (1958), sobre marchas de John Philip Sousa.'},
   ],
-  pergunta: {q:'Qual ato de Jewels é uma homenagem à Rússia imperial e a Petipa?', opcoes:['Emeralds, com música de Fauré','Rubies, com música de Stravinsky','O prólogo, sem música','Diamonds, com música de Tchaikovsky'], certa:3, dica:'Pense no compositor de A Bela Adormecida.', explica:'**Diamonds**, com a Terceira Sinfonia de Tchaikovsky, lembra a grandeza do Mariinsky onde Balanchine se formou.'}
+  pergunta: {q:'Qual ato de Jewels é uma homenagem à Rússia imperial e a Petipa?', opcoes:['Emeralds, com música de Fauré','Rubies, com música de Stravinsky','O prólogo, sem música','Diamonds, com música de Tchaikovsky'], certa:3, dica:'Pense no compositor de A Bela Adormecida.', explica:'**Diamonds**, com a Terceira Sinfonia de Tchaikovsky, lembra a grandeza do Mariinsky, onde Balanchine se formou.'}
 },
 {
   titulo: 'Ashton e a escola inglesa',
