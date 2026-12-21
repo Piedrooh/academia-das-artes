@@ -82,6 +82,32 @@ function card(m, extra){
   );
 }
 
+/* ---------- música da tela inicial ---------- */
+const MUSICA = {titulo:'Johann Pachelbel, Cânone em Ré (c. 1680), arranjo para cravo', src:'audio/canon-pachelbel.mp3'};
+let audio = null, tocando = false;
+let querMusica = false; try{ querMusica = localStorage.getItem('aa-musica')==='1'; }catch(e){}
+function tocar(liga){
+  if(!audio){ audio = new Audio(MUSICA.src); audio.loop = true; audio.volume = 0.4; audio.preload = 'auto'; }
+  if(liga){ audio.play().then(()=>{ tocando = true; marcarBtn(); }).catch(()=>{ tocando = false; marcarBtn(); }); }
+  else { audio.pause(); tocando = false; marcarBtn(); }
+  querMusica = liga; try{ localStorage.setItem('aa-musica', liga?'1':'0'); }catch(e){}
+}
+function marcarBtn(){
+  const b = $('.musica'); if(!b) return;
+  b.setAttribute('aria-pressed', tocando?'true':'false');
+  b.classList.toggle('on', tocando);
+  b.querySelector('.ml').textContent = tocando? 'Pausar música' : 'Tocar música';
+}
+function botaoMusica(){
+  return h('button',{type:'button', class:'btn ghost small musica'+(tocando?' on':''), 'aria-pressed':tocando?'true':'false', title:MUSICA.titulo, onclick:()=>tocar(!tocando)},
+    h('span',{class:'mi','aria-hidden':'true'}, '\u266A'), h('span',{class:'ml'}, tocando? 'Pausar música' : 'Tocar música'));
+}
+/* o navegador só deixa tocar som depois de um toque na página: se ela deixou ligada, volta a tocar no primeiro toque */
+if(querMusica){
+  const primeiro = (e)=>{ document.removeEventListener('pointerdown', primeiro, true); if(!(e.target.closest && e.target.closest('.musica'))) tocar(true); };
+  document.addEventListener('pointerdown', primeiro, true);
+}
+
 /* ---------- topo ---------- */
 function topo(){
   const nAv = TRILHAS.av.mods.length, nBd = TRILHAS.bd.mods.length;
@@ -93,7 +119,8 @@ function topo(){
       h('div',{class:'sub'}, 'História da arte e do balé')),
     h('div',{class:'sp'}),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'trilhas'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Índice'),
-    h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'));
+    h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'),
+    botaoMusica());
   const hero = h('section',{class:'hero'},
     h('figure',{class:'quadro'},
       h('img',{src:'img/camargo-lancret.webp', alt:'Pintura rococó: a bailarina Marie Camargo dança num jardim, de vestido branco bordado de flores, cercada de músicos e convidados', width:1387, height:992}),
@@ -272,7 +299,7 @@ function como(){
       h('li',{}, h('b',{},'Desafio final. '), 'Obras e coreografias novas para reconhecer. Acertou, ganha a medalha do módulo.')));
 }
 function nota(){
-  return h('div',{class:'note'}, 'Já disponíveis: o Módulo 0 e o Módulo 1 das duas trilhas. Os outros vão ser montados, um de cada vez. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público).');
+  return h('div',{class:'note'}, 'Os 44 módulos estão disponíveis, 30 de artes visuais e 14 de balé e dança. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público). Música da tela inicial: '+MUSICA.titulo+', gravação sintetizada para este site a partir da partitura, que está em domínio público.');
 }
 
 /* ---------- tela ---------- */

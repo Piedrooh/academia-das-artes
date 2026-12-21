@@ -269,3 +269,11 @@ h2.sec small{display:block;font-family:var(--disp);font-weight:600;font-style:it
   .tl{padding-left:26px}.ehead{margin-left:-26px}
   .ehead h3{font-size:24px}
 }
+
+/* botão de música */
+.btn.musica{display:inline-flex;align-items:center;gap:6px}
+.btn.musica .mi{font-size:16px;line-height:1}
+.btn.musica.on{background:var(--rose2);border-color:var(--rose3);color:var(--rose3)}
+.btn.musica.on .mi{animation:aa-nota 1.6s ease-in-out infinite}
+@keyframes aa-nota{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.btn.musica.on .mi{animation:none}}
