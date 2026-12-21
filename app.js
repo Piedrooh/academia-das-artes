@@ -121,6 +121,7 @@ function topo(){
     h('div',{class:'sp'}),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'trilhas'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Índice'),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'),
+    h('a',{class:'btn ghost small', href:'anotacoes.html'}, 'Meu caderno'),
     botaoMusica());
   const hero = h('section',{class:'hero'},
     h('figure',{class:'quadro'},

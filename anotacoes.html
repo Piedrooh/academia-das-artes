@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Meu caderno · Academia das Artes</title>
+<meta name="theme-color" content="#f7eedc">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="app.css?v=7">
+<link rel="stylesheet" href="anotacoes.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="logo" href="./"><div class="brand">Academia <span>das Artes</span></div><div class="sub">História da arte e do balé</div></a>
+    <div class="sp"></div>
+    <a class="btn ghost small" href="./">← Índice</a>
+  </header>
+  <section class="caderno">
+    <div class="ckick">Anotações e aprendizados</div>
+    <h1>Meu caderno</h1>
+    <p class="cintro">Escreva aqui o que quiser guardar: o que aprendeu, obras de que gostou, passos para treinar, dúvidas. Tudo é salvo sozinho enquanto você escreve.</p>
+    <div class="cbar">
+      <button type="button" class="btn ghost small" id="data">Pôr a data de hoje</button>
+      <button type="button" class="btn ghost small" id="baixar">Baixar uma cópia</button>
+      <span class="cstatus" id="status" aria-live="polite"></span>
+    </div>
+    <label class="sr" for="texto">Minhas anotações</label>
+    <textarea id="texto" spellcheck="true" placeholder="Hoje aprendi que…"></textarea>
+    <p class="cnota">As anotações ficam guardadas neste aparelho e neste navegador. Para não perder, use "Baixar uma cópia" de vez em quando, principalmente antes de limpar os dados do navegador ou trocar de celular.</p>
+  </section>
+</div>
+<noscript><p style="padding:20px">Ative o JavaScript para usar o caderno.</p></noscript>
+<script src="anotacoes.js?v=1"></script>
+</body>
+</html>

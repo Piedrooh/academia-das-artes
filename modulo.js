@@ -122,6 +122,7 @@ function topo(aba){
     h('header',{class:'topbar'},
       h('a',{class:'logo', href:'./'}, h('div',{class:'brand'}, 'Academia ', h('span',{},'das Artes')), h('div',{class:'sub'}, 'História da arte e do balé')),
       h('div',{class:'sp'}),
+      h('a',{class:'btn ghost small', href:'anotacoes.html'}, 'Meu caderno'),
       h('a',{class:'btn ghost small', href:'./'}, '← Índice')),
     h('section',{class:'mhero '+TR},
       medalha('lg'),
