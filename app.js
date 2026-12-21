@@ -83,7 +83,7 @@ function card(m, extra){
 }
 
 /* ---------- música da tela inicial ---------- */
-const MUSICA = {titulo:'Johann Pachelbel, Cânone em Ré (c. 1680), arranjo para cravo', src:'audio/canon-pachelbel.mp3'};
+const MUSICA = {titulo:'Johann Pachelbel, Cânone em Ré (c. 1680), ao piano por Lee Galloway', src:'audio/canon-piano.mp3'};
 let audio = null, tocando = false;
 let querMusica = false; try{ querMusica = localStorage.getItem('aa-musica')==='1'; }catch(e){}
 function tocar(liga){
@@ -116,7 +116,8 @@ function topo(){
   const top = h('header',{class:'topbar'},
     h('div',{class:'logo'},
       h('div',{class:'brand'}, 'Academia ', h('span',{},'das Artes')),
-      h('div',{class:'sub'}, 'História da arte e do balé')),
+      h('div',{class:'sub'}, 'História da arte e do balé'),
+      h('div',{class:'amor'}, 'Eu te amo, minha pipinha')),
     h('div',{class:'sp'}),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'trilhas'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Índice'),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'),
@@ -299,7 +300,7 @@ function como(){
       h('li',{}, h('b',{},'Desafio final. '), 'Obras e coreografias novas para reconhecer. Acertou, ganha a medalha do módulo.')));
 }
 function nota(){
-  return h('div',{class:'note'}, 'Os 44 módulos estão disponíveis, 30 de artes visuais e 14 de balé e dança. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público). Música da tela inicial: '+MUSICA.titulo+', gravação sintetizada para este site a partir da partitura, que está em domínio público.');
+  return h('div',{class:'note'}, 'Os 44 módulos estão disponíveis, 30 de artes visuais e 14 de balé e dança. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público). Música da tela inicial: '+MUSICA.titulo+' (leegalloway.com), Wikimedia Commons, licença CC BY-SA 3.0, convertida para MP3.');
 }
 
 /* ---------- tela ---------- */
