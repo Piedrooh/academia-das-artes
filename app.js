@@ -12,7 +12,7 @@ function h(tag, attrs, ...kids){
     else if(k.startsWith('on')) el.addEventListener(k.slice(2), v);
     else el.setAttribute(k, v===true? '' : v);
   }
-  for(const k of kids.flat()){
+  for(const k of kids.flat(Infinity)){
     if(k==null || k===false) continue;
     el.append(k.nodeType? k : document.createTextNode(String(k)));
   }
