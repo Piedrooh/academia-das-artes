@@ -28,4 +28,5 @@ document.getElementById('baixar').addEventListener('click', ()=>{
   document.body.append(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 });
 ajustar();
+if(window.AA){ const ind=document.querySelector('.topbar a.btn'); if(ind) ind.before(AA.botaoTV()); }
 })();

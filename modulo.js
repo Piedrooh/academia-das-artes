@@ -123,6 +123,7 @@ function topo(aba){
       h('a',{class:'logo', href:'./'}, h('div',{class:'brand'}, 'Academia ', h('span',{},'das Artes')), h('div',{class:'sub'}, 'História da arte e do balé')),
       h('div',{class:'sp'}),
       h('a',{class:'btn ghost small', href:'anotacoes.html'}, 'Meu caderno'),
+      window.AA? AA.botaoTV() : null,
       h('a',{class:'btn ghost small', href:'./'}, '← Índice')),
     h('section',{class:'mhero '+TR},
       medalha('lg'),
@@ -154,18 +155,83 @@ function telaAula(n){
   const prox = i<DADOS.aulas.length-1
     ? h('a',{class:'btn gold', href:'#aula-'+(n+1), onclick:()=>marcar('aulas',i)}, 'Próxima aula →')
     : h('a',{class:'btn gold', href:'#leitura', onclick:()=>marcar('aulas',i)}, 'Ir para a leitura guiada →');
-  return h('article',{class:'mbody aula'},
+  const art = h('article',{class:'mbody aula'},
     h('div',{class:'akick'}, `Aula ${n} de ${DADOS.aulas.length}`),
     h('h2',{class:'atit'}, a.titulo),
+    barraOuvir(n),
     a.blocos.map(bloco),
     a.pergunta? h('section',{class:'fixar'}, h('h3',{class:'sub'}, 'Para fixar'), pergunta(a.pergunta, ()=>marcar('aulas',i))) : null,
     h('div',{class:'anav'}, ant, prox));
+  if(sessionStorage.getItem('aa-continuar')===String(n)){ sessionStorage.removeItem('aa-continuar'); setTimeout(()=>lerAula(n, art), 700); }
+  return art;
 }
+
+/* ---------- ouvir a aula (voz do aparelho) ---------- */
+const VOZ = window.AA && AA.voz;
+let lendoAula = 0;
+function trechosDaAula(art){
+  const sel = '.atit, :scope > p, :scope > h3.sub, :scope > ul.lista > li, :scope > dl.termos > dt, :scope > dl.termos > dd, :scope > aside .ct, :scope > aside p, :scope > .video b, :scope > figure figcaption';
+  return [...art.querySelectorAll(sel)].map(el=>({el, txt: el.matches('dt')? el.textContent+'.' : el.textContent}));
+}
+function lerAula(n, art){
+  if(!VOZ || !VOZ.ok) return;
+  art = art || $('article.aula');
+  if(!art) return;
+  lendoAula = n;
+  VOZ.ler(trechosDaAula(art), {fim: ()=>{
+    lendoAula = 0;
+    const i = n-1;
+    marcar('aulas', i);
+    if(!(window.AA && AA.tv.auto)) return;
+    if(i < DADOS.aulas.length-1){ sessionStorage.setItem('aa-continuar', String(n+1)); location.hash = 'aula-'+(n+1); }
+    else { const fimEl = $('.ouvir .ofim'); if(fimEl) fimEl.textContent = 'Fim das aulas deste módulo. Que tal a leitura guiada?'; }
+  }});
+}
+function barraOuvir(n){
+  if(!VOZ || !VOZ.ok) return null;
+  const bt = h('button',{type:'button', class:'btn rose small btn-ouvir'});
+  const st = h('button',{type:'button', class:'btn ghost small', hidden:true}, 'Parar');
+  const auto = h('input',{type:'checkbox', id:'auto-aula'}); auto.checked = AA.tv.auto;
+  auto.addEventListener('change', ()=>{ AA.tv.auto = auto.checked; });
+  const fim = h('span',{class:'ofim', 'aria-live':'polite'});
+  function estado(){
+    const ativa = VOZ.falando && lendoAula===n;
+    bt.textContent = !ativa? '\u25B6 Ouvir a aula' : (VOZ.pausada? '\u25B6 Continuar' : '\u275A\u275A Pausar');
+    st.hidden = !ativa;
+  }
+  bt.addEventListener('click', ()=>{
+    if(VOZ.falando && lendoAula===n){ VOZ.pausada? VOZ.continuar() : VOZ.pausar(); }
+    else { fim.textContent=''; lerAula(n); }
+    estado();
+  });
+  st.addEventListener('click', ()=>{ VOZ.parar(); lendoAula=0; estado(); });
+  VOZ.aoMudar(estado); estado();
+  const vs = VOZ.vozesDo('pt');
+  let sel = null;
+  if(vs.length>1){
+    const atual = VOZ.vozAtual('pt-BR');
+    sel = h('select',{class:'ovoz', 'aria-label':'Escolher a voz'}, vs.map(v=>{ const o=h('option',{value:v.name}, v.name.replace(/^(Microsoft|Google)\s*/,'').replace(/\s*\(.*\)$/,'').slice(0,40)); if(v.name===atual) o.selected=true; return o; }));
+    sel.addEventListener('change', ()=>VOZ.definirVoz('pt', sel.value));
+  }
+  return h('div',{class:'ouvir'}, bt, st,
+    h('label',{class:'oauto', for:'auto-aula'}, auto, ' Continuar para a próxima aula'),
+    sel, fim);
+}
+
 function telaObras(){
   const keys = DADOS.ordemObras || Object.keys(OBRA).filter(k=>!OBRA[k].desafio);
   return h('div',{class:'mbody'},
     P('p', TR==='av'? 'As obras centrais do módulo. Toque numa imagem para ampliar, ou em **Ver a ficha** para ler a análise.' : 'As imagens e obras centrais do módulo. Toque numa imagem para ampliar, ou em **Ver a ficha** para ler a análise.', 'mintro'),
     h('div',{class:'galeria-obras'}, keys.map(k=>figura(k))));
+}
+function botaoFav(o){
+  const LS = window.AA && AA.ls; if(!LS) return null;
+  const on = () => new Set(LS.get('aa-fav', [])).has(o.img);
+  const b = h('button',{type:'button', class:'btn ghost small ofav'});
+  const pinta = () => { const v=on(); b.classList.toggle('on', v); b.setAttribute('aria-pressed', v?'true':'false'); b.textContent = v? '\u2665 Nas favoritas' : '\u2661 Guardar nas favoritas'; };
+  b.addEventListener('click', ()=>{ const f=new Set(LS.get('aa-fav', [])); f.has(o.img)? f.delete(o.img) : f.add(o.img); LS.set('aa-fav',[...f]); pinta(); });
+  pinta();
+  return h('div',{class:'ofavrow'}, b, h('a',{href:'galeria.html', class:'ofavlink'}, 'Ver a galeria'));
 }
 function telaObra(key){
   const o = OBRA[key]; if(!o) return telaObras();
@@ -175,6 +241,7 @@ function telaObra(key){
       figura(key,{semLegenda:true}),
       h('div',{class:'fotxt'},
         h('h2',{class:'atit'}, o.titulo),
+        botaoFav(o),
         h('dl',{class:'dados'},
           o.autor? [h('dt',{},'Autoria'), h('dd',{}, o.autor)] : null,
           o.data? [h('dt',{},'Data'), h('dd',{}, o.data)] : null,
@@ -321,6 +388,7 @@ function umaChance(q, cb){
 /* ---------- roteamento por # ---------- */
 function render(){
   const hs = (location.hash||'#aulas').slice(1);
+  if(VOZ && !sessionStorage.getItem('aa-continuar')){ VOZ.parar(); lendoAula = 0; }
   let aba = hs.split('-')[0], arg = hs.slice(aba.length+1);
   if(aba==='aula') aba='aulas';
   if(aba==='obra') aba='obras';

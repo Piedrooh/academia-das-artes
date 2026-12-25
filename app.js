@@ -82,13 +82,26 @@ function card(m, extra){
   );
 }
 
-/* ---------- música da tela inicial ---------- */
-const MUSICA = {titulo:'Johann Pachelbel, Cânone em Ré (c. 1680), ao piano por Lee Galloway', src:'audio/canon-piano.mp3'};
-let audio = null, tocando = false;
+/* ---------- música da tela inicial: playlist de gravações reais com licença livre ---------- */
+const PLAYLIST = (window.PLAYLIST && window.PLAYLIST.length)? window.PLAYLIST : [
+  {titulo:'Pachelbel, Cânone em Ré', interp:'Lee Galloway, piano', src:'audio/canon-piano.mp3', credito:'Lee Galloway (leegalloway.com), Wikimedia Commons, CC BY-SA 3.0'}
+];
+const MUSICA = {titulo: PLAYLIST.map(f=>f.titulo).join(', ')};
+let audio = null, tocando = false, faixa = 0;
+try{ faixa = Math.min(PLAYLIST.length-1, Math.max(0, parseInt(localStorage.getItem('aa-faixa')||'0',10)||0)); }catch(e){}
+if(window.AA) AA.musica.aoPausar = ()=>{ if(tocando) tocar(false); };
 let querMusica = false; try{ querMusica = localStorage.getItem('aa-musica')==='1'; }catch(e){}
+function carregar(i){
+  faixa = (i+PLAYLIST.length)%PLAYLIST.length;
+  try{ localStorage.setItem('aa-faixa', String(faixa)); }catch(e){}
+  if(!audio){ audio = new Audio(); audio.volume = 0.4; audio.preload = 'auto'; audio.addEventListener('ended', ()=>{ carregar(faixa+1); tocar(true); }); }
+  audio.loop = PLAYLIST.length===1;
+  audio.src = PLAYLIST[faixa].src;
+  marcarBtn();
+}
 function tocar(liga){
-  if(!audio){ audio = new Audio(MUSICA.src); audio.loop = true; audio.volume = 0.4; audio.preload = 'auto'; }
-  if(liga){ audio.play().then(()=>{ tocando = true; marcarBtn(); }).catch(()=>{ tocando = false; marcarBtn(); }); }
+  if(!audio) carregar(faixa);
+  if(liga){ if(window.AA && AA.voz.falando) AA.voz.parar(); audio.play().then(()=>{ tocando = true; marcarBtn(); }).catch(()=>{ tocando = false; marcarBtn(); }); }
   else { audio.pause(); tocando = false; marcarBtn(); }
   querMusica = liga; try{ localStorage.setItem('aa-musica', liga?'1':'0'); }catch(e){}
 }
@@ -97,10 +110,17 @@ function marcarBtn(){
   b.setAttribute('aria-pressed', tocando?'true':'false');
   b.classList.toggle('on', tocando);
   b.querySelector('.ml').textContent = tocando? 'Pausar música' : 'Tocar música';
+  const f = PLAYLIST[faixa]; b.title = f.titulo+' · '+f.interp;
+  const n = $('.faixa'); if(n){ n.textContent = tocando? f.titulo+' · '+f.interp : ''; }
+  const px = $('.musica-prox'); if(px) px.hidden = !tocando || PLAYLIST.length<2;
 }
 function botaoMusica(){
-  return h('button',{type:'button', class:'btn ghost small musica'+(tocando?' on':''), 'aria-pressed':tocando?'true':'false', title:MUSICA.titulo, onclick:()=>tocar(!tocando)},
-    h('span',{class:'mi','aria-hidden':'true'}, '\u266A'), h('span',{class:'ml'}, tocando? 'Pausar música' : 'Tocar música'));
+  const f = PLAYLIST[faixa];
+  return h('span',{class:'musicabox'},
+    h('button',{type:'button', class:'btn ghost small musica'+(tocando?' on':''), 'aria-pressed':tocando?'true':'false', title:f.titulo+' · '+f.interp, onclick:()=>tocar(!tocando)},
+      h('span',{class:'mi','aria-hidden':'true'}, '\u266A'), h('span',{class:'ml'}, tocando? 'Pausar música' : 'Tocar música')),
+    h('button',{type:'button', class:'btn ghost small musica-prox', hidden:!tocando || PLAYLIST.length<2, 'aria-label':'Próxima música', title:'Próxima música', onclick:()=>{ carregar(faixa+1); tocar(true); }}, '\u23ED'),
+    h('span',{class:'faixa', 'aria-live':'polite'}, tocando? f.titulo+' · '+f.interp : ''));
 }
 /* o navegador só deixa tocar som depois de um toque na página: se ela deixou ligada, volta a tocar no primeiro toque */
 if(querMusica){
@@ -121,7 +141,10 @@ function topo(){
     h('div',{class:'sp'}),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'trilhas'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Índice'),
     h('a',{class:'btn ghost small', href:'#trilhas', onclick:(e)=>{e.preventDefault(); mudar({view:'tempo'}); document.getElementById('trilhas').scrollIntoView({behavior:'smooth'});}}, 'Linha do tempo'),
+    h('a',{class:'btn ghost small', href:'galeria.html'}, 'Galeria'),
+    h('a',{class:'btn ghost small', href:'passos.html'}, 'Passos de balé'),
     h('a',{class:'btn ghost small', href:'anotacoes.html'}, 'Meu caderno'),
+    window.AA? AA.botaoTV() : null,
     botaoMusica());
   const hero = h('section',{class:'hero'},
     h('figure',{class:'quadro'},
@@ -301,7 +324,7 @@ function como(){
       h('li',{}, h('b',{},'Desafio final. '), 'Obras e coreografias novas para reconhecer. Acertou, ganha a medalha do módulo.')));
 }
 function nota(){
-  return h('div',{class:'note'}, 'Os 44 módulos estão disponíveis, 30 de artes visuais e 14 de balé e dança. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público). Música da tela inicial: '+MUSICA.titulo+' (leegalloway.com), Wikimedia Commons, licença CC BY-SA 3.0, convertida para MP3.');
+  return h('div',{class:'note'}, 'Os 44 módulos estão disponíveis, 30 de artes visuais e 14 de balé e dança. As imagens vêm de acervos abertos, em domínio público ou com licença livre, e cada ficha de obra traz o crédito. Os vídeos abrem a busca no YouTube. Pintura do topo: La Camargo Dançando, de Nicolas Lancret, c. 1730, National Gallery of Art, Washington (domínio público). Músicas da tela inicial (gravações convertidas para MP3): '+PLAYLIST.map(f=>f.titulo+', '+f.interp+' ('+f.credito+')').join('; ')+'.');
 }
 
 /* ---------- tela ---------- */
