@@ -291,7 +291,7 @@ function abrir(m){
           pronto(m)? null : h('p',{class:'mais'}, 'O módulo completo terá de 10 a 20 '+(m.t==='bd'?'obras e coreografias':'obras')+' analisadas, com '+(m.t==='bd'?'trechos de apresentações em vídeo.':'imagens de acervos abertos de museus.')))),
       h('section',{class:'pratica'},
         h('div',{}, h('h4',{},'Leitura guiada'), h('p',{}, m.leitura)),
-        h('div',{}, h('h4',{},'Glossário e flashcards'), h('div',{class:'gl'}, m.glossario.map(g=>h('span',{},g))), h('p',{class:'mais'},'Mais termos entram com as aulas.')),
+        h('div',{}, h('h4',{},'Glossário e flashcards'), h('div',{class:'gl'}, m.glossario.map(g=>h('span',{},g)))),
         h('div',{}, h('h4',{},'Desafio final'), h('p',{}, m.t==='bd'
           ? 'Assistir a trechos de coreografias que não apareceram nas aulas e dizer a época, a escola e o coreógrafo. Acertando, ganha a '+m.medalha+'.'
           : 'Ver obras que não apareceram nas aulas e dizer a época, o estilo e o artista. Acertando, ganha a '+m.medalha+'.'))),

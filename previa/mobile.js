@@ -24,7 +24,10 @@ function montar(){
   fundo.addEventListener('click', fechar);
   menu.querySelector('.mmh button').addEventListener('click', fechar);
   top.append(bt); document.body.append(fundo, menu);
+  medir();
 }
+function medir(){ const t=document.querySelector('.topbar'); if(t) document.documentElement.style.setProperty('--topo', Math.round(t.getBoundingClientRect().height)+'px'); }
+window.addEventListener('resize', medir);
 const obs = new MutationObserver(()=>montar());
 document.addEventListener('DOMContentLoaded', ()=>{ montar(); obs.observe(document.getElementById('app')||document.body, {childList:true}); });
 if(document.readyState!=='loading'){ montar(); obs.observe(document.getElementById('app')||document.body, {childList:true}); }

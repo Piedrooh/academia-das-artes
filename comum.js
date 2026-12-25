@@ -162,8 +162,8 @@ AA.botaoTV = function(){
 
 /* ---------- prévia do visual novo (só para quem abriu previa/) ---------- */
 if(ls.get('aa-previa', null)===1 || localStorage.getItem('aa-previa')==='1'){
-  const l = document.createElement('link'); l.rel='stylesheet'; l.href='previa/mobile.css?v=1'; document.head.append(l);
-  const sc = document.createElement('script'); sc.src='previa/mobile.js?v=1'; document.head.append(sc);
+  const l = document.createElement('link'); l.rel='stylesheet'; l.href='previa/mobile.css?v=2'; document.head.append(l);
+  const sc = document.createElement('script'); sc.src='previa/mobile.js?v=2'; document.head.append(sc);
 }
 
 /* ---------- offline ---------- */

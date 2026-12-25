@@ -32,6 +32,7 @@
   .mmenu-fundo{position:fixed;inset:0;z-index:35;background:rgba(75,52,67,.3);opacity:0;pointer-events:none;transition:opacity .25s}
   .mmenu-fundo.aberto{opacity:1;pointer-events:auto}
   /* menos moldura: cartões limpos, sem a moldura dupla */
+  .setbox .in{box-shadow:0 -10px 30px rgba(60,40,50,.3) !important}
   .mbody,.howto,.xcab,.caderno,.mhero,.card{box-shadow:0 2px 10px rgba(95,70,60,.08) !important;border-radius:12px}
   .hero{border-radius:12px;box-shadow:0 2px 10px rgba(95,70,60,.08)}
   .hero .moldura{display:none}
@@ -48,7 +49,7 @@
   .stat{border-radius:12px;padding:10px 8px;box-shadow:none}
   .stat b{font-size:26px}
   .stat span{font-size:13.5px}
-  .ctrls{top:57px;margin:12px -12px 0;padding:10px 12px;border-radius:0}
+  .ctrls{top:var(--topo,57px);margin:12px -12px 0;padding:10px 12px;border-radius:0}
   .card{padding:16px 16px 14px}
   .card h3{font-size:22px}
   .card p{font-size:15.5px}
@@ -59,7 +60,7 @@
   .mhero h1{font-size:23px;line-height:1.1}
   .mhero .per{font-size:20px}
   .prog{justify-content:flex-start}
-  .mtabs{position:sticky;top:57px;z-index:20;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:0;margin:10px -12px 0;padding:0 8px;
+  .mtabs{position:sticky;top:var(--topo,57px);z-index:20;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:0;margin:10px -12px 0;padding:0 8px;
     border:0;border-bottom:1px solid var(--line);border-radius:0;background:rgba(253,248,239,.96);box-shadow:none}
   .mtabs::-webkit-scrollbar{display:none}
   .mtab{flex:none;padding:12px 12px 10px;border-radius:0;font-size:15px;border-bottom:3px solid transparent;background:none !important;box-shadow:none !important}
@@ -75,7 +76,8 @@
   .xcab{padding:16px 14px}
   .xcab h1{font-size:40px}
   .cintro{font-size:16px}
-  .gctrls{top:57px}
+  .gctrls{top:var(--topo,57px)}
   .plista{grid-template-columns:1fr}
   .caderno{padding:16px 12px 20px}
 }
+body.modal .previa-faixa{display:none}
