@@ -160,11 +160,8 @@ AA.botaoTV = function(){
   return b;
 };
 
-/* ---------- prévia do visual novo (só para quem abriu previa/) ---------- */
-if(ls.get('aa-previa', null)===1 || localStorage.getItem('aa-previa')==='1'){
-  const l = document.createElement('link'); l.rel='stylesheet'; l.href='previa/mobile.css?v=3'; document.head.append(l);
-  const sc = document.createElement('script'); sc.src='previa/mobile.js?v=3'; document.head.append(sc);
-}
+/* a prévia do visual virou o visual de todos; limpa a marca antiga */
+try{ localStorage.removeItem('aa-previa'); }catch(e){}
 
 /* ---------- offline ---------- */
 if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){

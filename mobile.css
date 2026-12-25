@@ -1,7 +1,4 @@
-/* PRÉVIA do visual novo no celular. Só carrega quando a prévia está ligada (previa/index.html). */
-.previa-faixa{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:50;display:flex;gap:10px;align-items:center;
-  background:var(--ink);color:var(--cream);font-family:var(--body);font-size:14px;padding:7px 8px 7px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(75,52,67,.35)}
-.previa-faixa a{color:var(--ink);background:var(--goldl);text-decoration:none;font-weight:600;padding:4px 10px;border-radius:999px}
+/* Visual no celular (até 700 px): topo fixo com menu, menos moldura, abas sublinhadas. */
 .mmenu-btn,.mmenu,.mmenu-fundo{display:none}
 @media (max-width:700px){
   body{font-size:17px}
@@ -80,4 +77,3 @@
   .plista{grid-template-columns:1fr}
   .caderno{padding:16px 12px 20px}
 }
-body.modal .previa-faixa{display:none}

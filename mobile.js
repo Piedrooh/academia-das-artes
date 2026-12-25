@@ -1,4 +1,4 @@
-/* PRÉVIA: no celular, os botões do topo vão para um menu que abre de baixo. */
+/* No celular, os botões do topo vão para um menu que abre de baixo. */
 (function(){
 'use strict';
 function montar(){
@@ -32,7 +32,4 @@ window.addEventListener('resize', medir);
 const obs = new MutationObserver(()=>montar());
 document.addEventListener('DOMContentLoaded', ()=>{ montar(); obs.observe(document.getElementById('app')||document.body, {childList:true}); });
 if(document.readyState!=='loading'){ montar(); obs.observe(document.getElementById('app')||document.body, {childList:true}); }
-// faixa para sair da prévia
-const f = document.createElement('div'); f.className='previa-faixa'; f.innerHTML = 'Prévia do visual novo <a href="'+(location.pathname.includes('/previa/')?'':'previa/')+'sair.html">Voltar ao atual</a>';
-(document.body? Promise.resolve() : new Promise(r=>document.addEventListener('DOMContentLoaded', r))).then(()=>document.body.append(f));
 })();
