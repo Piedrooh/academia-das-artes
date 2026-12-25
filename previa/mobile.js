@@ -3,6 +3,7 @@
 'use strict';
 function montar(){
   const top = document.querySelector('.topbar'); if(!top || top.querySelector('.mmenu-btn')) return;
+  document.querySelectorAll('body > .mmenu, body > .mmenu-fundo').forEach(e=>e.remove());
   const itens = [...top.querySelectorAll(':scope > .btn, :scope > .musicabox')];
   if(!itens.length) return;
   const bt = document.createElement('button'); bt.type='button'; bt.className='mmenu-btn'; bt.setAttribute('aria-expanded','false'); bt.innerHTML='<span aria-hidden="true">&#9776;</span> Menu';

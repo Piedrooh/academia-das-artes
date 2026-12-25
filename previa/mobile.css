@@ -2,7 +2,7 @@
 .previa-faixa{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:50;display:flex;gap:10px;align-items:center;
   background:var(--ink);color:var(--cream);font-family:var(--body);font-size:14px;padding:7px 8px 7px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(75,52,67,.35)}
 .previa-faixa a{color:var(--ink);background:var(--goldl);text-decoration:none;font-weight:600;padding:4px 10px;border-radius:999px}
-.mmenu-btn{display:none}
+.mmenu-btn,.mmenu,.mmenu-fundo{display:none}
 @media (max-width:700px){
   body{font-size:17px}
   .wrap{padding:0 12px 80px}
@@ -17,7 +17,7 @@
   .topbar > .btn, .topbar > .musicabox{display:none}
   .mmenu-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;
     background:var(--cream);font-family:var(--disp);font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--ink)}
-  .mmenu{position:fixed;inset:auto 0 0 0;z-index:40;background:var(--cream);border-top:1px solid var(--gold);border-radius:18px 18px 0 0;
+  .mmenu{display:block;position:fixed;inset:auto 0 0 0;z-index:40;background:var(--cream);border-top:1px solid var(--gold);border-radius:18px 18px 0 0;
     padding:10px 14px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(75,52,67,.25);transform:translateY(105%);transition:transform .25s}
   .mmenu.aberto{transform:none}
   .mmenu .mmh{display:flex;justify-content:space-between;align-items:center;font-family:var(--script);font-size:28px;color:var(--gold3);padding:2px 4px 8px}
@@ -29,7 +29,7 @@
   .mmenu .mml .musicabox .btn{border:0;background:none;padding:14px 6px;font-size:16px}
   .mmenu .mml .musicabox .faixa{width:100%;padding:0 6px 10px;font-size:14px;font-style:italic;color:var(--ink2)}
   .mmenu .mml .btn.on{color:var(--rose3)}
-  .mmenu-fundo{position:fixed;inset:0;z-index:35;background:rgba(75,52,67,.3);opacity:0;pointer-events:none;transition:opacity .25s}
+  .mmenu-fundo{display:block;position:fixed;inset:0;z-index:35;background:rgba(75,52,67,.3);opacity:0;pointer-events:none;transition:opacity .25s}
   .mmenu-fundo.aberto{opacity:1;pointer-events:auto}
   /* menos moldura: cartões limpos, sem a moldura dupla */
   .setbox .in{box-shadow:0 -10px 30px rgba(60,40,50,.3) !important}
