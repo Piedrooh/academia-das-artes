@@ -171,42 +171,76 @@ const VOZ = window.AA && AA.voz;
 let lendoAula = 0;
 function trechosDaAula(art){
   const sel = '.atit, :scope > p, :scope > h3.sub, :scope > ul.lista > li, :scope > dl.termos > dt, :scope > dl.termos > dd, :scope > aside .ct, :scope > aside p, :scope > .video b, :scope > figure figcaption';
-  return [...art.querySelectorAll(sel)].map(el=>({el, txt: el.matches('dt')? el.textContent+'.' : el.textContent}));
+  return [...art.querySelectorAll(sel)].map(el=>({el, txt: el.matches('dt')? el.textContent+'.' : el.textContent.replace(/\s*Ver a ficha\s*$/,'')}));
+}
+/* narração gravada (voz Dora, Kokoro): data/narracao.js traz, por aula, o início de cada trecho em segundos */
+const NARR = window.NARRACAO || {};
+let narr = null;
+function temNarracao(n){ return !!NARR[ID+'-'+n]; }
+function narrar(n, art){
+  const marcas = NARR[ID+'-'+n];
+  const els = trechosDaAula(art).map(t=>t.el);
+  if(window.AA){ AA.musica.pausar(); if(AA.voz) AA.voz.parar(true); }
+  if(narr){ narr.pause(); }
+  narr = new Audio('audio/aulas/'+ID+'-'+n+'.mp3');
+  narr.preload = 'auto';
+  lendoAula = n;
+  let atual = -1;
+  narr.addEventListener('timeupdate', ()=>{
+    let k = 0; while(k+1 < marcas.length && marcas[k+1] <= narr.currentTime+0.05) k++;
+    if(k!==atual && els[k]){ els.forEach(e=>e.classList.remove('lendo')); els[k].classList.add('lendo'); try{ els[k].scrollIntoView({block:'center', behavior:'smooth'}); }catch(e){} atual=k; }
+  });
+  narr.addEventListener('play', ()=>estadoNarr());
+  narr.addEventListener('pause', ()=>estadoNarr());
+  narr.addEventListener('ended', ()=>{ els.forEach(e=>e.classList.remove('lendo')); narr=null; lendoAula=0; estadoNarr(); fimDaAula(n); });
+  narr.play().catch(()=>{ narr=null; lendoAula=0; estadoNarr(); });
+  estadoNarr();
+}
+let estadoNarr = ()=>{};
+function pararNarr(){ if(narr){ narr.pause(); narr=null; } lendoAula=0; document.querySelectorAll('.lendo').forEach(e=>e.classList.remove('lendo')); estadoNarr(); }
+function fimDaAula(n){
+  const i = n-1;
+  marcar('aulas', i);
+  if(!(window.AA && AA.tv.auto)) return;
+  if(i < DADOS.aulas.length-1){ sessionStorage.setItem('aa-continuar', String(n+1)); location.hash = 'aula-'+(n+1); }
+  else { const fimEl = $('.ouvir .ofim'); if(fimEl) fimEl.textContent = 'Fim das aulas deste módulo. Que tal a leitura guiada?'; }
 }
 function lerAula(n, art){
-  if(!VOZ || !VOZ.ok) return;
   art = art || $('article.aula');
   if(!art) return;
+  if(temNarracao(n)) return narrar(n, art);
+  if(!VOZ || !VOZ.ok) return;
   lendoAula = n;
-  VOZ.ler(trechosDaAula(art), {fim: ()=>{
-    lendoAula = 0;
-    const i = n-1;
-    marcar('aulas', i);
-    if(!(window.AA && AA.tv.auto)) return;
-    if(i < DADOS.aulas.length-1){ sessionStorage.setItem('aa-continuar', String(n+1)); location.hash = 'aula-'+(n+1); }
-    else { const fimEl = $('.ouvir .ofim'); if(fimEl) fimEl.textContent = 'Fim das aulas deste módulo. Que tal a leitura guiada?'; }
-  }});
+  VOZ.ler(trechosDaAula(art), {fim: ()=>{ lendoAula = 0; fimDaAula(n); }});
 }
 function barraOuvir(n){
-  if(!VOZ || !VOZ.ok) return null;
+  const gravada = temNarracao(n);
+  if(!gravada && (!VOZ || !VOZ.ok)) return null;
   const bt = h('button',{type:'button', class:'btn rose small btn-ouvir'});
   const st = h('button',{type:'button', class:'btn ghost small', hidden:true}, 'Parar');
   const auto = h('input',{type:'checkbox', id:'auto-aula'}); auto.checked = AA.tv.auto;
   auto.addEventListener('change', ()=>{ AA.tv.auto = auto.checked; });
   const fim = h('span',{class:'ofim', 'aria-live':'polite'});
   function estado(){
+    if(gravada){
+      const ativa = !!narr && lendoAula===n;
+      bt.textContent = !ativa? '\u25B6 Ouvir a aula' : (narr.paused? '\u25B6 Continuar' : '\u275A\u275A Pausar');
+      st.hidden = !ativa; return;
+    }
     const ativa = VOZ.falando && lendoAula===n;
     bt.textContent = !ativa? '\u25B6 Ouvir a aula' : (VOZ.pausada? '\u25B6 Continuar' : '\u275A\u275A Pausar');
     st.hidden = !ativa;
   }
   bt.addEventListener('click', ()=>{
+    if(gravada){ if(narr && lendoAula===n){ narr.paused? narr.play() : narr.pause(); } else { fim.textContent=''; lerAula(n); } estado(); return; }
     if(VOZ.falando && lendoAula===n){ VOZ.pausada? VOZ.continuar() : VOZ.pausar(); }
     else { fim.textContent=''; lerAula(n); }
     estado();
   });
-  st.addEventListener('click', ()=>{ VOZ.parar(); lendoAula=0; estado(); });
-  VOZ.aoMudar(estado); estado();
-  const vs = VOZ.vozesDo('pt');
+  st.addEventListener('click', ()=>{ if(gravada) pararNarr(); else { VOZ.parar(); lendoAula=0; } estado(); });
+  if(gravada) estadoNarr = estado; else { VOZ.aoMudar(estado); }
+  estado();
+  const vs = gravada? [] : VOZ.vozesDo('pt');
   let sel = null;
   if(vs.length>1){
     const atual = VOZ.vozAtual('pt-BR');
@@ -388,7 +422,7 @@ function umaChance(q, cb){
 /* ---------- roteamento por # ---------- */
 function render(){
   const hs = (location.hash||'#aulas').slice(1);
-  if(VOZ && !sessionStorage.getItem('aa-continuar')){ VOZ.parar(); lendoAula = 0; }
+  if(!sessionStorage.getItem('aa-continuar')){ if(VOZ) VOZ.parar(); if(narr){ narr.pause(); narr=null; } lendoAula = 0; }
   let aba = hs.split('-')[0], arg = hs.slice(aba.length+1);
   if(aba==='aula') aba='aulas';
   if(aba==='obra') aba='obras';

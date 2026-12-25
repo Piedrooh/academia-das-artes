@@ -60,3 +60,9 @@ html.tv :focus{outline:4px solid var(--gold) !important;outline-offset:4px;box-s
 html.tv .wrap{max-width:1280px}
 html.tv .gfav{width:46px;height:46px;font-size:24px}
 @supports not (zoom:1){html.tv{font-size:130%}}
+/* página Ver na TV */
+.tvpasso{margin-top:16px}
+.tvsub{color:var(--ink2);font-style:italic;margin-top:-4px}
+.tvlista{padding-left:24px;font-size:18px;line-height:1.6;margin:6px 0 14px}
+.tvlista li{margin:8px 0}
+.tvend{margin:8px 0 2px;display:inline-block;font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.5px;padding:8px 16px;border:1px dashed var(--gold);border-radius:8px;background:var(--goldl);color:var(--ink);word-break:break-all}

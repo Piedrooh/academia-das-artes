@@ -144,6 +144,7 @@ function topo(){
     h('a',{class:'btn ghost small', href:'galeria.html'}, 'Galeria'),
     h('a',{class:'btn ghost small', href:'passos.html'}, 'Passos de balé'),
     h('a',{class:'btn ghost small', href:'anotacoes.html'}, 'Meu caderno'),
+    h('a',{class:'btn ghost small', href:'tv.html'}, 'Ver na TV'),
     window.AA? AA.botaoTV() : null,
     botaoMusica());
   const hero = h('section',{class:'hero'},
