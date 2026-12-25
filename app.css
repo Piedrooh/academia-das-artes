@@ -301,3 +301,7 @@ h2.sec small{display:block;font-family:var(--disp);font-weight:600;font-style:it
   .mfoot .breve{font-size:14px}
   .mfoot .btn{flex:none;font-size:14px;padding:10px 16px}
 }
+
+/* números das medalhas: algarismos alinhados e centrados */
+.medal{font-variant-numeric:lining-nums tabular-nums}
+.medal .mn{display:block;line-height:1;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;position:relative;top:.04em;letter-spacing:0}
