@@ -52,6 +52,8 @@
 .oauto{font-size:15.5px;color:var(--ink2);display:flex;gap:6px;align-items:center;cursor:pointer}
 .oauto input{width:18px;height:18px;accent-color:var(--rose3)}
 .ovoz{border:1px solid var(--line);border-radius:999px;padding:5px 10px;font:inherit;font-size:14.5px;background:var(--cream);color:var(--ink);max-width:220px}
+.oguardar{flex-basis:100%;text-align:left;border:0;background:none;padding:2px 0;font:inherit;font-size:14.5px;font-style:italic;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.oguardar:disabled{text-decoration:none;cursor:default}
 .ofim{font-style:italic;color:var(--rose3);font-size:15.5px}
 .lendo{background:linear-gradient(transparent 0,rgba(232,209,143,.55) 0) !important;border-radius:2px;box-shadow:0 0 0 4px rgba(232,209,143,.55)}
 /* modo TV */

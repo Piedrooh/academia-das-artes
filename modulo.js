@@ -177,12 +177,26 @@ function trechosDaAula(art){
 const NARR = window.NARRACAO || {};
 let narr = null;
 function temNarracao(n){ return !!NARR[ID+'-'+n]; }
+function urlNarr(n){ return 'audio/aulas/'+ID+'-'+n+'.mp3'; }
+// guarda o áudio no aparelho, para ouvir de novo sem internet
+async function guardarNarr(urls, aoAvancar){
+  if(!('caches' in window)) return false;
+  try{
+    const c = await caches.open('aa-narracao'); let feitos = 0;
+    for(const u of urls){
+      if(!(await c.match(u))){ const r = await fetch(u); if(r.ok) await c.put(u, r); }
+      feitos++; if(aoAvancar) aoAvancar(feitos, urls.length);
+    }
+    return true;
+  }catch(e){ return false; }
+}
 function narrar(n, art){
   const marcas = NARR[ID+'-'+n];
   const els = trechosDaAula(art).map(t=>t.el);
   if(window.AA){ AA.musica.pausar(); if(AA.voz) AA.voz.parar(true); }
   if(narr){ narr.pause(); }
-  narr = new Audio('audio/aulas/'+ID+'-'+n+'.mp3');
+  narr = new Audio(urlNarr(n));
+  guardarNarr([urlNarr(n)]);
   narr.preload = 'auto';
   lendoAula = n;
   let atual = -1;
@@ -247,9 +261,20 @@ function barraOuvir(n){
     sel = h('select',{class:'ovoz', 'aria-label':'Escolher a voz'}, vs.map(v=>{ const o=h('option',{value:v.name}, v.name.replace(/^(Microsoft|Google)\s*/,'').replace(/\s*\(.*\)$/,'').slice(0,40)); if(v.name===atual) o.selected=true; return o; }));
     sel.addEventListener('change', ()=>VOZ.definirVoz('pt', sel.value));
   }
+  let guardar = null;
+  if(gravada && 'caches' in window){
+    const urls = DADOS.aulas.map((a,i)=>i+1).filter(temNarracao).map(urlNarr);
+    guardar = h('button',{type:'button', class:'oguardar'}, 'Guardar o áudio do módulo para ouvir sem internet');
+    guardar.addEventListener('click', async ()=>{
+      guardar.disabled = true;
+      const ok = await guardarNarr(urls, (f,t)=>{ guardar.textContent = 'Guardando o áudio: '+f+' de '+t+'…'; });
+      guardar.textContent = ok? 'Áudio do módulo guardado neste aparelho' : 'Não deu para guardar agora. Tente com internet.';
+      if(!ok) guardar.disabled = false;
+    });
+  }
   return h('div',{class:'ouvir'}, bt, st,
     h('label',{class:'oauto', for:'auto-aula'}, auto, ' Continuar para a próxima aula'),
-    sel, fim);
+    sel, fim, guardar);
 }
 
 function telaObras(){
