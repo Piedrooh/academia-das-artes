@@ -1,3 +1,4 @@
+[hidden]{display:none !important}
 /* Academia das Artes: galeria, dicionário de passos, ouvir a aula e modo TV */
 .xcab{margin-top:14px;padding:22px 30px 18px;background:rgba(253,248,239,.92);border:1px solid var(--gold);border-radius:4px;text-align:center;
   box-shadow:inset 0 0 0 5px rgba(253,248,239,.95),inset 0 0 0 6px rgba(195,154,62,.4),var(--sh)}
